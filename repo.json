@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 194,
+    "DownloadCount": 195,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -67,7 +67,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 206,
+    "DownloadCount": 207,
     "LastUpdate": 1793231688,
     "CategoryTags": [
       "ui",
@@ -106,7 +106,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 215,
+    "DownloadCount": 216,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -120,7 +120,7 @@
     "Author": "GitHixy",
     "Name": "ProAutoInviter",
     "InternalName": "ProAutoInviter",
-    "AssemblyVersion": "0.2.0.0",
+    "AssemblyVersion": "0.2.1.0",
     "Description": "ProAutoInviter watches the chat channels you pick and invites to your party the players whose messages match your keywords, like LFG or inv pls. A blacklist of words keeps out the ones you don't want: in the Occult Crescent, invite everyone asking for CEs and FATEs but nobody writing LFG tower.\n\nWHAT YOU GET\n\n- Profiles, each with its own keywords, blocked words and channels: Say, Shout, Yell, tells, Free Company, Linkshells, Cross-world Linkshells, Novice Network and more.\n- Whole words, phrases, wildcards (inv*) or regular expressions, and a Try a message box that shows you exactly what would match and why.\n- Zone profiles: entering the Occult Crescent can switch to your CE profile by itself, and, only if you want, turn auto-invite on and off on the way in and out.\n- Reads the game's replies: a declined invite frees its seat at once, and players who keep saying no are skipped.\n- A player blacklist, a cooldown so nobody gets invited twice in a row, and a human-like delay before every invite.\n- Stops by itself when the party is full, after a number of invites, or when you change zone.\n- A floating status bar and a server bar entry that show at a glance whether it's on, with your party count. One click starts or stops it.\n- A live activity feed: who was invited, who was skipped and why.\n\nGETTING STARTED\n\nType /pai to open the settings, pick or build a profile, then press Start (or /pai on).\nFound a bug or have an idea? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nProAutoInviter sends party invites for you, which is why it lives in a custom repository and not the official one. It never writes in chat, only invites, and it's off in PvP. Settings are stored locally and nothing is ever uploaded.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/ProAutoInviter",
@@ -142,17 +142,17 @@
     "Punchline": "Invite the people who ask for a party, and only them.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/ProAutoInviter/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.2.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.2.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.2.0.0/latest.zip",
-    "DownloadCount": 7,
-    "LastUpdate": 1796485861,
+    "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.2.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.2.1.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.2.1.0/latest.zip",
+    "DownloadCount": 8,
+    "LastUpdate": 1796498521,
     "CategoryTags": [
       "social",
       "utility"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Zone profiles and honest answers\n\n- **New**: Zone profiles: a profile can claim zones (Profiles → Zones → Add this zone). Entering one switches to it, and leaving goes back to the profile you were using. Turn it on in Rules → Zones.\n- **New**: Each zone profile can also turn auto-invite on when you arrive and off when you leave. Both are separate choices and start off.\n- **New**: The game's replies are read: when someone declines, their seat is freed at once instead of being held until the invite times out. Works in every client language.\n- **New**: Players who decline twice aren't invited again until the plugin reloads. The number, or turning it off, is in Rules → Answers to invites.\n- **New**: Invites the game turns down (already in another party, Busy, using the Party Finder, can't be found) free their seat too, and the pop-up says why.\n- **Improved**: The Occult Crescent template now comes with South Horn as its zone."
+    "Changelog": "## Quieter zone changes\n\n- **Fixed**: With a full party, the Party full pop-up no longer comes back every time you change zone. The same goes for Not the party leader.\n- **Fixed**: No more A seat opened up right after a zone loads: the party list is read again only once it has settled."
   }
 ]
