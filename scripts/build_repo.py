@@ -71,8 +71,14 @@ def build_entry(plugin):
         "IsHide": False,
         "IsTestingExclusive": stable is None,
     })
+    # The release notes travel in repo.json, so the installer and the website show them
+    # without calling the GitHub API themselves.
+    if (main.get("body") or "").strip():
+        entry["Changelog"] = main["body"].strip().replace("\r\n", "\n")
     if testing:
         entry["TestingAssemblyVersion"] = read_manifest(find_asset(testing), entry["InternalName"])["AssemblyVersion"]
+        if (testing.get("body") or "").strip():
+            entry["TestingChangelog"] = testing["body"].strip().replace("\r\n", "\n")
 
     print(f"  {repo}: {entry['AssemblyVersion']}" + (f" (testing {entry['TestingAssemblyVersion']})" if testing else ""))
     return entry

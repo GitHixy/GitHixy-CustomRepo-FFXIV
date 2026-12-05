@@ -28,14 +28,15 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 190,
+    "DownloadCount": 192,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
       "jobs"
     ],
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "Changelog": "First release."
   },
   {
     "Author": "GitHixy",
@@ -66,14 +67,15 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 203,
+    "DownloadCount": 204,
     "LastUpdate": 1793231688,
     "CategoryTags": [
       "ui",
       "utility"
     ],
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "Changelog": "## What's changed\n\n- Pick the map's shape and resize it on screen"
   },
   {
     "Author": "GitHixy",
@@ -104,14 +106,15 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 212,
+    "DownloadCount": 213,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
       "jobs"
     ],
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "Changelog": "First release."
   },
   {
     "Author": "GitHixy",
@@ -142,13 +145,14 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.2.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.2.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.2.0.0/latest.zip",
-    "DownloadCount": 3,
+    "DownloadCount": 5,
     "LastUpdate": 1796485861,
     "CategoryTags": [
       "social",
       "utility"
     ],
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "Changelog": "## Zone profiles and honest answers\n\n- **New**: Zone profiles: a profile can claim zones (Profiles → Zones → Add this zone). Entering one switches to it, and leaving goes back to the profile you were using. Turn it on in Rules → Zones.\n- **New**: Each zone profile can also turn auto-invite on when you arrive and off when you leave. Both are separate choices and start off.\n- **New**: The game's replies are read: when someone declines, their seat is freed at once instead of being held until the invite times out. Works in every client language.\n- **New**: Players who decline twice aren't invited again until the plugin reloads. The number, or turning it off, is in Rules → Answers to invites.\n- **New**: Invites the game turns down (already in another party, Busy, using the Party Finder, can't be found) free their seat too, and the pop-up says why.\n- **Improved**: The Occult Crescent template now comes with South Horn as its zone."
   }
 ]
