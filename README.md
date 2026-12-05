@@ -2,6 +2,7 @@
   <img src="https://raw.githubusercontent.com/GitHixy/Chant/main/icon.png" alt="Chant" width="64" height="64">
   <img src="https://raw.githubusercontent.com/GitHixy/MoogleMap/main/icon.png" alt="MoogleMap" width="64" height="64">
   <img src="https://raw.githubusercontent.com/GitHixy/Aethermeter/main/icon.png" alt="Aethermeter" width="64" height="64">
+  <img src="https://raw.githubusercontent.com/GitHixy/ProAutoInviter/main/icon.png" alt="ProAutoInviter" width="64" height="64">
 </p>
 
 # GitHixy's Dalamud Plugins
@@ -36,6 +37,10 @@ Add it once and you can install, and get automatic updates for, every plugin lis
 | <img src="https://raw.githubusercontent.com/GitHixy/Chant/main/icon.png" width="40"> | [**Chant**](https://github.com/GitHixy/Chant) | A castbar that tells you when you can move, in the shape you like. |
 | <img src="https://raw.githubusercontent.com/GitHixy/MoogleMap/main/icon.png" width="40"> | [**MoogleMap**](https://github.com/GitHixy/MoogleMap) | A see-through map over your screen, one key away. Kupo! |
 | <img src="https://raw.githubusercontent.com/GitHixy/Aethermeter/main/icon.png" width="40"> | [**Aethermeter**](https://github.com/GitHixy/Aethermeter) | A damage and healing meter that lives inside the game. |
+| <img src="https://raw.githubusercontent.com/GitHixy/ProAutoInviter/main/icon.png" width="40"> | [**ProAutoInviter**](https://github.com/GitHixy/ProAutoInviter) | Invite the people who ask for a party, and only them. |
+
+> [!IMPORTANT]
+> **ProAutoInviter acts for you.** Unlike the other plugins here, which are purely visual, it sends party invites on your behalf when someone's chat message matches your keywords. That's why it lives only in this repository and will never be on the official one. It never writes in chat and it's off in PvP. Use it with common sense.
 
 > [!WARNING]
 > **Aethermeter: logs for FFLogs don't work yet.** FFLogs doesn't accept logs written by Aethermeter as valid, so they can't be used for rankings. I've contacted FF Logs about making them compliant, and I'll update this page when there's news. For ranked logs, keep using ACT or [IINACT](https://github.com/marzent/IINACT) for now.

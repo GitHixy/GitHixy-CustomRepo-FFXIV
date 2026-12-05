@@ -1,5 +1,6 @@
 [
   { "repo": "GitHixy/Chant",       "categoryTags": ["ui", "jobs"] },
   { "repo": "GitHixy/MoogleMap",   "categoryTags": ["ui", "utility"] },
-  { "repo": "GitHixy/Aethermeter", "categoryTags": ["ui", "jobs"] }
+  { "repo": "GitHixy/Aethermeter", "categoryTags": ["ui", "jobs"] },
+  { "repo": "GitHixy/ProAutoInviter", "categoryTags": ["social", "utility"] }
 ]
