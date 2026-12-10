@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 220,
+    "DownloadCount": 222,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -67,7 +67,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 231,
+    "DownloadCount": 232,
     "LastUpdate": 1793231688,
     "CategoryTags": [
       "ui",
@@ -106,7 +106,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 251,
+    "DownloadCount": 252,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -120,7 +120,7 @@
     "Author": "GitHixy",
     "Name": "ProAutoInviter",
     "InternalName": "ProAutoInviter",
-    "AssemblyVersion": "0.3.1.0",
+    "AssemblyVersion": "0.3.2.0",
     "Description": "ProAutoInviter watches the chat channels you pick and invites to your party the players whose messages match your keywords, like LFG or inv pls. A blacklist of words keeps out the ones you don't want: in the Occult Crescent, invite everyone asking for CEs and FATEs but nobody writing LFG tower.\n\nWHAT YOU GET\n\n- Profiles, each with its own keywords, blocked words and channels: Say, Shout, Yell, tells, Free Company, Linkshells, Cross-world Linkshells, Novice Network and more.\n- Whole words, phrases, wildcards (inv*) or regular expressions, and a Try a message box that shows you exactly what would match and why.\n- Zone profiles: entering the Occult Crescent can switch to your CE profile by itself, and, only if you want, turn auto-invite on and off on the way in and out.\n- Reads the game's replies: a declined invite frees its seat at once, and players who keep saying no are skipped.\n- Optionally removes party members who stay offline too long, after a warning, so their seat can be filled again.\n- A player blacklist, a cooldown so nobody gets invited twice in a row, and a human-like delay before every invite.\n- Stops by itself when the party is full, after a number of invites, or when you change zone.\n- A floating status bar and a server bar entry that show at a glance whether it's on, with your party count. One click starts or stops it.\n- A live activity feed: who was invited, who was skipped and why.\n\nGETTING STARTED\n\nType /pai to open the settings, pick or build a profile, then press Start (or /pai on).\nFound a bug or have an idea? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nProAutoInviter sends party invites for you, which is why it lives in a custom repository and not the official one. It never writes in chat, only invites, and it's off in PvP. Settings are stored locally and nothing is ever uploaded.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/ProAutoInviter",
@@ -142,17 +142,17 @@
     "Punchline": "Invite the people who ask for a party, and only them.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/ProAutoInviter/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.1.0/latest.zip",
-    "DownloadCount": 39,
-    "LastUpdate": 1796849015,
+    "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
+    "DownloadCount": 41,
+    "LastUpdate": 1796944221,
     "CategoryTags": [
       "social",
       "utility"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Smooth moves\n\n- **Improved**: Teleporting inside the same zone, like between aetherytes in the Occult Crescent, no longer counts as a zone change: the queue and the invites waiting for an answer are kept, and Turn off when changing zone doesn't fire.\n- **Improved**: Loading screens no longer pause it: it keeps listening, and whoever asks while the screen is black is invited as soon as it's over.\n- **New**: The status bar glides between states: the colour fades across, the state slides out as the new one slides in, and a ring of the new colour spreads from the frame.\n- **New**: A loading look for the bar: arcs circling the power button and a light gliding along the bottom edge. The top light now winds down to a stop on a pause and speeds back up after.\n- **New**: /pai preview also takes the bar through every state, to see it all without waiting.\n- **Fixed**: Someone who asked during a loading screen could be invited without their character id, which the Occult Crescent needs."
+    "Changelog": "## Watch the clock\n\n- **New**: Offline party members get a banner under the status bar that stays up with a countdown to their removal, turning from amber to red as time runs out.\n- **New**: The banner shows how it ended: Removed, Back online, or Countdown stopped if they left on their own. You can see exactly when someone is removed.\n- **New**: /pai preview shows two sample countdowns: one comes back in time, one runs out.\n- **Changed**: The one-off Offline, Back online and Removed pop-ups are replaced by the banner. The Activity feed still lists them."
   }
 ]
