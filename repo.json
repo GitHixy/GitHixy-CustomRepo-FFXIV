@@ -154,5 +154,43 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "Changelog": "## Watch the clock\n\n- **New**: Offline party members get a banner under the status bar that stays up with a countdown to their removal, turning from amber to red as time runs out.\n- **New**: The banner shows how it ended: Removed, Back online, or Countdown stopped if they left on their own. You can see exactly when someone is removed.\n- **New**: /pai preview shows two sample countdowns: one comes back in time, one runs out.\n- **Changed**: The one-off Offline, Back online and Removed pop-ups are replaced by the banner. The Activity feed still lists them."
+  },
+  {
+    "Author": "GitHixy",
+    "Name": "AutoPalace",
+    "InternalName": "AutoPalace",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- A campaign that knows what it's after: it farms floors 51-60 for aetherpool first, then goes for the solo 1-200 run, and comes back to farm when the next floors need stronger gear.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It experiments on practice runs and plays it safe on the real one.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus vnavmesh to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. Everything it learns stays on your computer.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/GitHixy/AutoPalace",
+    "Tags": [
+      "deep dungeon",
+      "palace of the dead",
+      "potd",
+      "solo",
+      "automation",
+      "bossmod",
+      "vnavmesh"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Press Start. Climb the Palace of the Dead alone, floor 1 to 200.",
+    "AcceptsFeedback": true,
+    "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.1.0.0/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1797171731,
+    "CategoryTags": [
+      "duty",
+      "automation"
+    ],
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "Changelog": "## Welcome to AutoPalace\n\n- **New**: Press Start and AutoPalace runs the Palace of the Dead solo: teleport to Quarrymill, the captain's menus and save slots, every floor, every boss and the way out.\n- **New**: A campaign towards floor 200: warm-up sets and aetherpool farming on floors 51-60 first, then the title run from floor 1, coming back to farm when the next floors need stronger gear.\n- **New**: A brain that learns on its own from every floor: how hard to pull, when to head straight for the exit, which monsters hurt, and when to panic. It experiments on practice runs and plays it safe on the real one.\n- **New**: Pomanders used on purpose: Steel, Strength and Raising before bosses, Sight and Safety past floor 100, Serenity and Purity as cures, Witching and Lust when a pull goes wrong, and never a wasted coffer.\n- **New**: Built on BossMod (VBM) for every combat job: its AI, its rotations and its Deep Dungeon module, plus vnavmesh for walking outside and in boss arenas.\n- **New**: A watchdog that notices when the character stands still and gets it moving again, and keeps each set inside its 60 minutes.\n- **New**: Sustaining Potions bought by itself: when they run low it trades Gelmorran Potsherds at the vendor next to the captain, and plays a practice set to earn more potsherds when there aren't enough for the title run.\n- **New**: A dependency check: it tells you after login what's missing, opens the plugin installer on it, warns about plugins that would fight it, and stops safely if VBM or vnavmesh goes away mid-run.\n- **New**: Run, Brain, Settings and Diagnostics tabs, and a small overlay with what it's doing right now."
   }
 ]
