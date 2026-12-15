@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 245,
+    "DownloadCount": 246,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -67,7 +67,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 255,
+    "DownloadCount": 256,
     "LastUpdate": 1793231688,
     "CategoryTags": [
       "ui",
@@ -106,7 +106,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 286,
+    "DownloadCount": 287,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -145,7 +145,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
-    "DownloadCount": 68,
+    "DownloadCount": 69,
     "LastUpdate": 1796944221,
     "CategoryTags": [
       "social",
@@ -159,7 +159,7 @@
     "Author": "GitHixy",
     "Name": "AutoPalace",
     "InternalName": "AutoPalace",
-    "AssemblyVersion": "0.2.0.0",
+    "AssemblyVersion": "0.3.0.0",
     "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- A campaign that knows what it's after: it farms floors 51-60 for aetherpool first, then goes for the solo 1-200 run, and comes back to farm when the next floors need stronger gear.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It experiments on practice runs and plays it safe on the real one.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus vnavmesh to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. Everything it learns stays on your computer.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPalace",
@@ -180,17 +180,17 @@
     "Punchline": "Press Start. Climb the Palace of the Dead alone, floor 1 to 200.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.2.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.2.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.2.0.0/latest.zip",
-    "DownloadCount": 34,
-    "LastUpdate": 1797310038,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.0.0/latest.zip",
+    "DownloadCount": 40,
+    "LastUpdate": 1797333303,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Past floor 100: Lonely Explorer on a Warrior\n\n- **New**: A bestiary from day one: every Palace monster's aggro, danger and moves from NecroLens and OfDungeonsDeep, so dangerous monsters and big hits are respected before the first death.\n- **New**: Interrupts and stuns for every role: Interject and Low Blow for tanks, Leg Sweep for melee, Head Graze for physical ranged.\n- **New**: Paths go around sleeping monsters' aggro ranges (sight cones and proximity) instead of waking them.\n- **New**: Sustaining Potions used generously: on the pull against dangerous monsters, whenever the regen wears off with several enemies on us, and almost on cooldown during bosses.\n- **New**: Gold and silver coffers near a lit Cairn of Passage are opened on the way out.\n- **New**: The Expedition Bishop appraises the Accursed Hoard sacks between runs.\n- **New**: Overlay: job and level, potions found and drunk, Accursed Hoard pieces and all sixteen pomanders.\n- **Improved**: Full pomander stacks for the wall: a fourth pomander in a coffer means using one of ours and taking it.\n- **Improved**: Lust stays up to five stacks on a boss when HP allows; Intuition when the game says the hoard is here; no second Witching on a pack already transformed; past floor 100 the last Steel and Strength wait for the boss.\n- **Improved**: Cold Feet on floor 50 is handled by turning away.\n- **Fixed**: The Giddy Bomb is no longer pushed into the Godmother while something is casting Self-destruct.\n- **Fixed**: Floor 100's result screen counts as a cleared set, not a timeout that ended the title run.\n- **Fixed**: An Entry Point window left open after a reload no longer freezes the run in the hall."
+    "Changelog": "## Floors 141-200: dodging what VBM doesn't know\n\n- **New**: Untelegraphed cones the community marks as directional (the Manticore's Ripper Claw, the Fachan's instant death, Snowclops, Arch Demon, Shabti) are dodged by stepping behind the caster.\n- **New**: One monster at a time: a fight that starts next to sleeping monsters is pulled away from them before it turns into four at once.\n- **New**: An update check: a chat line and a toast when the repository has a newer AutoPalace.\n- **Improved**: The interrupt is kept for deadly moves that can be interrupted (the Demon's Charybdis, 90% of max HP) instead of going on harmless casts.\n- **Improved**: While chasing an add, a cast known to hit hard gives VBM its feet back to dodge it (Ah Puch's Entropic Flame).\n- **Improved**: Instant hits with no cast bar (Final Sting) are logged with who was around."
   }
 ]
