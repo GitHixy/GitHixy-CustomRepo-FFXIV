@@ -58,9 +58,9 @@ These plugins are on the official repository, so you can install them from `/xlp
 |---|---|---|---|
 | <img src="https://raw.githubusercontent.com/GitHixy/LootView/main/icon.png" width="40"> | [**LootView**](https://github.com/GitHixy/LootView) | Stable | See every item you and your party pick up, as it drops. |
 | <img src="https://raw.githubusercontent.com/GitHixy/HitSpark/main/icon.png" width="40"> | [**HitSpark**](https://github.com/GitHixy/HitSpark) | Testing | Replace the game's combat numbers with animated, styleable fly text. |
-| <img src="https://raw.githubusercontent.com/GitHixy/FateLimit/main/icon.png" width="40"> | [**FateLimit**](https://github.com/GitHixy/FateLimit) | Testing | See the edge of every FATE, and know before you step out of it. |
+| <img src="https://raw.githubusercontent.com/GitHixy/FateLimit/main/icon.png" width="40"> | [**FateLimit**](https://github.com/GitHixy/FateLimit) | Stable | See the edge of every FATE, and know before you step out of it. |
 
-To see the plugins in **Testing**, open `/xlsettings`, go to the **Experimental** tab, turn on **Get plugin testing builds** and save. They then show up in `/xlplugins`.
+To see a plugin in **Testing**, open `/xlsettings`, go to the **Experimental** tab, turn on **Get plugin testing builds** and save. They then show up in `/xlplugins`.
 
 > [!NOTE]
 > **Installed HitSpark or FateLimit from this repository?** They are no longer listed here and won't get updates from it. Uninstall them, then install them again from the official list as described above.
