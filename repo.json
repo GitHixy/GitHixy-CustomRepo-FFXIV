@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 295,
+    "DownloadCount": 296,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -67,7 +67,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 305,
+    "DownloadCount": 306,
     "LastUpdate": 1793231688,
     "CategoryTags": [
       "ui",
@@ -106,7 +106,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 337,
+    "DownloadCount": 338,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -145,7 +145,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
-    "DownloadCount": 117,
+    "DownloadCount": 118,
     "LastUpdate": 1796944221,
     "CategoryTags": [
       "social",
@@ -159,7 +159,7 @@
     "Author": "GitHixy",
     "Name": "AutoPalace",
     "InternalName": "AutoPalace",
-    "AssemblyVersion": "0.3.40.0",
+    "AssemblyVersion": "0.3.41.0",
     "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- A campaign that knows what it's after: it farms floors 51-60 for aetherpool first, then goes for the solo 1-200 run, and comes back to farm when the next floors need stronger gear.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It experiments on practice runs and plays it safe on the real one.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus vnavmesh to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. Everything it learns stays on your computer.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPalace",
@@ -180,17 +180,17 @@
     "Punchline": "Press Start. Climb the Palace of the Dead alone, floor 1 to 200.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.40.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.40.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.40.0/latest.zip",
-    "DownloadCount": 272,
-    "LastUpdate": 1797465945,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.41.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.41.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.41.0/latest.zip",
+    "DownloadCount": 278,
+    "LastUpdate": 1797469595,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Pulling away actually walks\n\n- **Fixed**: Pulling away from sleeping monsters stood still: the walk was dropped as soon as the fight started. It now walks there and waits for the monster to come, as long as it keeps coming.\n- **Fixed**: In a fight it no longer walks over to a monster still asleep (VBM picking one after a kill): the ones awake first."
+    "Changelog": "## Pulls past trap spots\n\n- **Fixed**: Pulling a monster out of its group stood still when every way to it crossed a possible trap (44 re-plans in 9s): it now walks the path up to the first trap, which is usually close enough for the shot.\n- **Improved**: Pulling away: when the monster catches up before the spot, it keeps going until it's clear of the sleeping ones."
   }
 ]
