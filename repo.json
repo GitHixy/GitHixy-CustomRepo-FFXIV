@@ -159,7 +159,7 @@
     "Author": "GitHixy",
     "Name": "AutoPalace",
     "InternalName": "AutoPalace",
-    "AssemblyVersion": "0.3.55.0",
+    "AssemblyVersion": "0.3.56.0",
     "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- A campaign that knows what it's after: it farms floors 51-60 for aetherpool first, then goes for the solo 1-200 run, and comes back to farm when the next floors need stronger gear.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It experiments on practice runs and plays it safe on the real one.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus vnavmesh to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. Everything it learns stays on your computer.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPalace",
@@ -180,17 +180,17 @@
     "Punchline": "Press Start. Climb the Palace of the Dead alone, floor 1 to 200.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.55.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.55.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.55.0/latest.zip",
-    "DownloadCount": 305,
-    "LastUpdate": 1797542117,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.56.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.56.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.56.0/latest.zip",
+    "DownloadCount": 302,
+    "LastUpdate": 1797542570,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## The held target really holds\n\n- **Fixed**: The target kept jumping between monsters because VBM was running a second preset next to ours (\"VBM Multibox\"), with its own auto targeting. In a fight AutoPalace now checks every half second and puts its own preset back alone (and logs which other preset was on).\n- **Improved**: While a target is held, VBM's own target picking (AutoTarget) stays passive: who dies first is AutoPalace's call.\n- **Fixed**: A floor finished while the plugin reloaded on the Cairn (an update landing there) kept its record and map; before, it went missing from the history and the community atlas."
+    "Changelog": "## The real target thief\n\n- **Fixed**: VBM always runs its built-in \"VBM Multibox\" preset next to ours when its AI is on, and that preset's AutoTarget retargets to the closest enemy all the time. While AutoPalace runs it's set to retarget only when there's no target (given back when AutoPalace stops), so the target AutoPalace holds stays put. 0.3.55's every-half-second preset reset is gone."
   }
 ]
