@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 346,
+    "DownloadCount": 347,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -67,7 +67,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 355,
+    "DownloadCount": 356,
     "LastUpdate": 1793231688,
     "CategoryTags": [
       "ui",
@@ -106,7 +106,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 388,
+    "DownloadCount": 389,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -145,7 +145,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
-    "DownloadCount": 166,
+    "DownloadCount": 167,
     "LastUpdate": 1796944221,
     "CategoryTags": [
       "social",
@@ -159,7 +159,7 @@
     "Author": "GitHixy",
     "Name": "AutoPalace",
     "InternalName": "AutoPalace",
-    "AssemblyVersion": "0.3.82.0",
+    "AssemblyVersion": "0.3.83.0",
     "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- A campaign that knows what it's after: it farms floors 51-60 for aetherpool first, then goes for the solo 1-200 run, and comes back to farm when the next floors need stronger gear.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It experiments on practice runs and plays it safe on the real one.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus vnavmesh to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. Everything it learns stays on your computer.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPalace",
@@ -180,17 +180,17 @@
     "Punchline": "Press Start. Climb the Palace of the Dead alone, floor 1 to 200.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.82.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.82.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.82.0/latest.zip",
-    "DownloadCount": 330,
-    "LastUpdate": 1797601265,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.83.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.83.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.83.0/latest.zip",
+    "DownloadCount": 334,
+    "LastUpdate": 1797607102,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Packs by default\n\n- **Improved**: Tanks take packs on every ordinary floor, 1 to 199: one at a time was 20-40% slower per floor than melee and ranged. A death in a set brings it down to two at a time there, a second one to one at a time.\n- **Improved**: Tanks head for the next group of sleeping monsters instead of a lone one closer by, when the group is not much farther and has nothing dangerous in it.\n- **Improved**: Past floor 100 a tank pulls two at most while Rampart or its big mitigation is on cooldown."
+    "Changelog": "## More damage\n\n- **Improved**: Tanks pull four at once on any floor when HP is 85% or more and both big defensives are ready, three with one of them on cooldown.\n- **Improved**: Floors 101-140: a Pomander of Strength when the set clock runs late (Maygi's handbook: Strength is for catching up on time).\n- **New**: Main-stat potions (Gemdraughts, Tinctures of the job's own stat) on bosses, on packs of three or more past floor 50, and in any fight while the set clock runs late. Bring some.\n- **New**: Floors 171-179: Sight instead of Safety, and with two or more monsters on us a landmine close by is walked onto so it takes 80% of their HP (Maygi's handbook). Only from 85% HP, never with a dangerous monster in the fight.\n- **Improved**: Kirtimukha with a tank: one hornet dies, the other is left to its Final Sting (it dies of it) and the target stays on the boss.\n- **Fixed**: Past floor 100 a hornet's Final Sting is met with Rampart and the big mitigation (it took 70% on floor 120); the invulnerability only goes up if the hit would still be lethal through them.\n- **New**: \"Stop after this set\" shows which floor the run stops after, and turns into \"Keep going\" to take it back.\n- **Changed**: A tank's pack is three or more, never two (two count as single target for VBM's rotations): a set that went badly takes three only with both big defensives ready, else one at a time.\n- **Changed**: No monster is pulled into a tank's pack while a dangerous one (an Ahriman and its petrifying gazes, floor 132) is in the fight.\n- **Fixed**: The Ahriman's Level 5 Petrify (131-140) is a cone in front of it, not a gaze: we get behind it instead of turning away, and the interrupt and stun are kept for it rather than spent on its Stone (attempt 34 died petrified on 134)."
   }
 ]
