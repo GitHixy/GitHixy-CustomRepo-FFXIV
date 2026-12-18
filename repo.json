@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 349,
+    "DownloadCount": 350,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -67,7 +67,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 358,
+    "DownloadCount": 359,
     "LastUpdate": 1793231688,
     "CategoryTags": [
       "ui",
@@ -106,7 +106,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 391,
+    "DownloadCount": 392,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -145,7 +145,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
-    "DownloadCount": 169,
+    "DownloadCount": 170,
     "LastUpdate": 1796944221,
     "CategoryTags": [
       "social",
@@ -159,7 +159,7 @@
     "Author": "GitHixy",
     "Name": "AutoPalace",
     "InternalName": "AutoPalace",
-    "AssemblyVersion": "0.3.84.0",
+    "AssemblyVersion": "0.3.85.0",
     "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- A campaign that knows what it's after: it farms floors 51-60 for aetherpool first, then goes for the solo 1-200 run, and comes back to farm when the next floors need stronger gear.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It experiments on practice runs and plays it safe on the real one.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus vnavmesh to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. Everything it learns stays on your computer.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPalace",
@@ -180,17 +180,17 @@
     "Punchline": "Press Start. Climb the Palace of the Dead alone, floor 1 to 200.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.84.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.84.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.84.0/latest.zip",
-    "DownloadCount": 363,
-    "LastUpdate": 1797612414,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.85.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.85.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.85.0/latest.zip",
+    "DownloadCount": 360,
+    "LastUpdate": 1797619711,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## A new overlay\n\n- **Fixed**: Every hornet in the fight shows its Final Sting countdown in the overlay, repeating every 22 seconds (some had none, and it vanished after the first sting). A boss's hornets (Spurge, Kirtimukha) count down to their own sting, about 26 seconds after they spawn.\n- **Improved**: While the Cairn is still closed, every job heads for the monsters near it or on the way there rather than just the closest one, so the walk is short once it opens. Tanks weigh it in when picking the next group.\n- **New**: The overlay has a gauge for the Cairn: a notch per kill the last floor's Cairn needed, lit kill by kill, full and glowing once it's open. It replaces the \"Cairn open\" badge.\n- **Changed**: The set clock in the overlay is a matching gauge that drains through the hour, a notch per floor, and pulses in the last ten minutes.\n- **Changed**: The overlay's details are compact tiles now: job, aetherpool arm and armor (with a bar to 99), Sustaining Potions, the Accursed Hoard and the pace, and in Learning the style on this set and the emergency HP (the brain's counts and the last floor's score are gone from it). Steel and Strength show as chips with a ring that empties as they run down. The overlay's \"Window\" button is called \"Settings\", which is what it opens. The floor is a badge next to the phase, and what we're doing is a card: an icon, the step, and the plan as a small pill with its reason."
+    "Changelog": "## Exact Cairn counts, Abyssal Drain as a heal, pomander cards\n\n- **Changed**: On a boss with a Pomander of Lust still to use, the main-stat potion waits until the Lust is over (or the boss is under 20%).\n- **Changed**: The Cairn gauge has six notches and marks the stretch from the third kill: a Cairn opens at a random 3 to 6 kills (5 most often over 20 floors), whatever the number of monsters or a Flight.\n- **Fixed**: Kills are counted for every monster in the fight, not only the ones targeting us (a floor counted 2 where the Cairn said 5), and never fewer than the Cairn's own count.\n- **Fixed**: Tanking a pack in one spot no longer counts as being stuck once the fight ends: it used to give up the floor's coffers, walk off and sometimes spend a Pomander of Sight or Safety (floors 43-49).\n- **Changed**: The tank stops pulling extra monsters in once the Cairn is open.\n- **Changed**: Overlay: Raising ready sits in the buff row with Steel and Strength, not among the badges.\n- **Improved**: Overlay: the floor's active effects (Affluence, Flight, Sight, the hoard...) are compact chips with an icon each, the full story on hover.\n- **Improved**: Overlay: pomanders are mini cards grouped by theme, with a pip per one held and a glow on Steel, Strength and Raising when we have them.\n- **Improved**: Dark Knight: Abyssal Drain is kept as a heal instead of going out (or its recast to Carve and Spit) at full HP: it drains below 55% HP with 2+ monsters on us, below 45% with one. Bosses keep VBM's own use.\n- **Improved**: The Cairn gauge counts kills exactly: every monster moves the Cairn the same (kill 1, 2, 3 show as 3, 5, 6, then +1 a kill), and the floor opens it at a hidden 3-6 kills."
   }
 ]
