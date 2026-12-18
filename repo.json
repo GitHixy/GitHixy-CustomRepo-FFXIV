@@ -159,7 +159,7 @@
     "Author": "GitHixy",
     "Name": "AutoPalace",
     "InternalName": "AutoPalace",
-    "AssemblyVersion": "0.3.81.0",
+    "AssemblyVersion": "0.3.82.0",
     "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- A campaign that knows what it's after: it farms floors 51-60 for aetherpool first, then goes for the solo 1-200 run, and comes back to farm when the next floors need stronger gear.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It experiments on practice runs and plays it safe on the real one.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus vnavmesh to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. Everything it learns stays on your computer.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPalace",
@@ -180,17 +180,17 @@
     "Punchline": "Press Start. Climb the Palace of the Dead alone, floor 1 to 200.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.81.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.81.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.81.0/latest.zip",
-    "DownloadCount": 325,
-    "LastUpdate": 1797600757,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.82.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.82.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.82.0/latest.zip",
+    "DownloadCount": 320,
+    "LastUpdate": 1797601265,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Packs past 100\n\n- **Improved**: Tanks fighting fewer monsters than they can hold pull the nearest safe sleeping monster in with their ranged attack (never dangerous ones, Wraiths or Mimics), keeping at it for a few seconds while the global cooldown rolls.\n- **Improved**: Tank packs no longer stop at floor 99: each set from 101 opens only after the set before went well with packs (no deaths, lowest HP 65% or more on average), and a death closes it again."
+    "Changelog": "## Packs by default\n\n- **Improved**: Tanks take packs on every ordinary floor, 1 to 199: one at a time was 20-40% slower per floor than melee and ranged. A death in a set brings it down to two at a time there, a second one to one at a time.\n- **Improved**: Tanks head for the next group of sleeping monsters instead of a lone one closer by, when the group is not much farther and has nothing dangerous in it.\n- **Improved**: Past floor 100 a tank pulls two at most while Rampart or its big mitigation is on cooldown."
   }
 ]
