@@ -159,7 +159,7 @@
     "Author": "GitHixy",
     "Name": "AutoPalace",
     "InternalName": "AutoPalace",
-    "AssemblyVersion": "0.3.71.0",
+    "AssemblyVersion": "0.3.72.0",
     "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- A campaign that knows what it's after: it farms floors 51-60 for aetherpool first, then goes for the solo 1-200 run, and comes back to farm when the next floors need stronger gear.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It experiments on practice runs and plays it safe on the real one.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus vnavmesh to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. Everything it learns stays on your computer.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPalace",
@@ -180,17 +180,17 @@
     "Punchline": "Press Start. Climb the Palace of the Dead alone, floor 1 to 200.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.71.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.71.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.71.0/latest.zip",
-    "DownloadCount": 294,
-    "LastUpdate": 1797562260,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.72.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.72.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.72.0/latest.zip",
+    "DownloadCount": 289,
+    "LastUpdate": 1797562799,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Packs pull by pull\n\n- **Improved**: A tank's pack size adapts pull by pull: four on floors 1-50 with HP near full and Rampart plus the big defensive ready, three normally, one at a time under 60% HP or with both defensives on cooldown.\n- **Fixed**: Packed floors are counted from the first pull of the floor: floors 42-45 had been missed, so 51-60 stayed closed. A set now opens after five good packed floors in the one before.\n- **Improved**: One Wraith at a time: with two or more around, pulls go one monster at a time. Scream's AoE is too wide to walk out of.\n- **Fixed**: Backing off after a pull (or pulling a fight away from sleepers) retraces the exact steps we walked and never goes back past a sleeping monster: it used to wake the one it had just snuck by."
+    "Changelog": "## Quicker back on its feet\n\n- **Fixed**: The tank's pull size reads the real cooldowns of Rampart and the big defensive: it flapped between three and one every few seconds during the GCD.\n- **Fixed**: Packs past floor 50 open after five good packed floors in the set before (older floors weigh a bit less, and five came to 4.9, just short).\n- **Improved**: Faster out of a stall: two steps back instead of three, 5s apart, and after 20s near the same spot (was 45) it walks off, to the nearest monster when there's no Cairn or coffer to go to."
   }
 ]
