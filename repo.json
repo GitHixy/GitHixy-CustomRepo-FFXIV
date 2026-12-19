@@ -159,7 +159,7 @@
     "Author": "GitHixy",
     "Name": "AutoPalace",
     "InternalName": "AutoPalace",
-    "AssemblyVersion": "0.3.89.0",
+    "AssemblyVersion": "0.3.90.0",
     "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo title run from floor 1 to 200, set after set, the save kept between sessions. No practice or farming sets: the aetherpool grows on the way.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It keeps to what has proven safe, and tries a faster style only after a clean floor at full health.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus vnavmesh to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPalace",
@@ -180,17 +180,17 @@
     "Punchline": "Press Start. Climb the Palace of the Dead alone, floor 1 to 200.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.89.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.89.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.89.0/latest.zip",
-    "DownloadCount": 492,
-    "LastUpdate": 1797686766,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.90.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.90.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.90.0/latest.zip",
+    "DownloadCount": 484,
+    "LastUpdate": 1797704539,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Unstuck walks, boss potions, Nybeth and Spurge\n\n- **Fixed**: Stuck twice at the same spot (VBM steering for a monster it can't reach): that monster is skipped for the floor and we walk to the next safe one ourselves, or to the Cairn if it's open. Floor 133 lost seven minutes to this and the set ran out of time on 140.\n- **Fixed**: Boss fights: the potion that keeps the regen going is drunk under 80% HP, not 97%. Kept on its recast all fight, it couldn't be drunk at 42%, 25% and 10% against Nybeth (floor 100, twice).\n- **Changed**: Nybeth with a tank: the boss stays the target and Corses die once they're in reach, no walking after each one (tanks took 635 s there against 290 s for the other roles).\n- **Fixed**: Spurge (20): no Lust (8 deaths in 150 fights with it, 1 in 85 without), and every role but a tank steps out of the hornets' reach before each Final Sting on the boss floor too.\n- **New**: A potion before a hornet's Final Sting when HP is under 75%, and a refused potion now logs when it's ready again."
+    "Changelog": "## AntiStuck: walls and trap circles\n\n- **New**: AntiStuck: the game's own collision, sixteen rays around the character. Pressed against a wall for 1.5 s (was 5), it steps a few yards to the most open side, towards the Cairn when it's open, never across a possible trap, a wider step each time the same wall comes back. Stepping back and walking off when stuck never aim inside a wall or a pillar any more.\n- **New**: The overlay's AntiStuck badge: the nearest wall live (green, amber under 3 y, red under 1 y), \"stepping out\" while it steps away from one, and how many times on this floor.\n- **Fixed**: After a Pomander of Sight only the traps it shows count for our own walks: the possible-trap circles kept every way closed (floor 35: 13 minutes in a 5-yard box with the Sight already used).\n- **Fixed**: A potion drunk during an animation lock is queued by the game: it was logged as refused. It now counts as drunk, and a real refusal logs the potions' recast (15 s)."
   }
 ]
