@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 354,
+    "DownloadCount": 355,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -67,7 +67,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 362,
+    "DownloadCount": 363,
     "LastUpdate": 1793231688,
     "CategoryTags": [
       "ui",
@@ -106,7 +106,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 396,
+    "DownloadCount": 397,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -145,7 +145,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
-    "DownloadCount": 173,
+    "DownloadCount": 174,
     "LastUpdate": 1796944221,
     "CategoryTags": [
       "social",
@@ -159,8 +159,8 @@
     "Author": "GitHixy",
     "Name": "AutoPalace",
     "InternalName": "AutoPalace",
-    "AssemblyVersion": "0.3.87.0",
-    "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- A campaign that knows what it's after: it farms floors 51-60 for aetherpool first, then goes for the solo 1-200 run, and comes back to farm when the next floors need stronger gear.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It experiments on practice runs and plays it safe on the real one.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus vnavmesh to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. Everything it learns stays on your computer.",
+    "AssemblyVersion": "0.3.88.0",
+    "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo title run from floor 1 to 200, set after set, the save kept between sessions. No practice or farming sets: the aetherpool grows on the way.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It keeps to what has proven safe, and tries a faster style only after a clean floor at full health.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus vnavmesh to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPalace",
     "Tags": [
@@ -180,17 +180,17 @@
     "Punchline": "Press Start. Climb the Palace of the Dead alone, floor 1 to 200.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.87.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.87.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.87.0/latest.zip",
-    "DownloadCount": 417,
-    "LastUpdate": 1797647166,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.88.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.88.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.88.0/latest.zip",
+    "DownloadCount": 422,
+    "LastUpdate": 1797649615,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Ah Puch, leaderboards, title run only\n\n- **Fixed**: A tank with five or more monsters on us uses Witching at once, whatever the HP (floor 134: two became eight with nothing pulled in, and Witching waited for the HP to drop).\n- **Fixed**: Ah Puch (140) and Ixtab (40): when the boss casts Scream with an add still up, the add's Tornado follows (72-100% of max HP) while Scream's Fear stops every action. Tanks now put their defensives and, if needed, the invulnerability up during the Scream cast (community data: 5 tank deaths in 23 Ah Puch fights, all to Tornado).\n- **Changed**: Tisiphone (150): her Zombies are no longer chased across the room. One dies once it reaches us, the rest are left to her Blood Rain, and the time goes on the boss (fights took 15-20 minutes).\n- **New**: Overlay: a Leaderboards button (bottom right) with each job's three best title runs from every player, one per player and anonymous; yours is marked \"You\". Jobs with no runs say \"No data\". A fixed-size window that shows everything at once, with a refresh button on the right of the header.\n- **Changed**: Shorter play-style names: Direct (only what opens the Cairn), Level, Clear, Pull 2, Pull 3. The plan line is short tags: proven / trial, level cap, danger near, behind time, overdue, 101+: Cairn only, packs.\n- **Changed**: Settings: \"Careful experiments on the title run\" and \"Experiment on practice runs\" are gone (always on), and so is the \"practice uses slot 2\" note.\n- **Changed**: Only the title run is played now: no more practice sets to farm aetherpool or potsherds. With fewer Sustaining Potions than the minimum to start a set it stops and says so. The farming setting and the aetherpool sliders are gone, and only the title run's save slot is used.\n- **Fixed**: Tank packs: the pull no longer drops to one at a time as soon as a pack is touched. Only a monster that really breaks packs does it now (one death in fifteen meetings, or under half HP on average, or three players killed); before, any monster that had ever killed us once counted, the Palace Sprite included.\n- **Improved**: Overlay: it no longer jumps up and down as badges and timers come and go. It grows at once and shrinks only after six seconds, with the buttons kept at the bottom.\n- **New**: The floor maps now record the monsters that join a fight on their own: how far away they were, whether they were wandering, and when. The log says it too (\"... joined the fight on its own from 18y away\")."
+    "Changelog": "## Shared tuning, Kirtimukha, Cairn walks\n\n- **New**: The emergency HP (when emergency pomanders go up) and a tank's pack size are now shared: every set blends what you learned on your own runs with what other players learned. Theirs weighs like ten floors and yours like the floors you played there, so a new player starts from the community and an experienced one keeps to its own.\n- **Changed**: Shared knowledge is downloaded every two hours (was four).\n- **Fixed**: With the Cairn open, a fight that ends no longer leaves VBM hunting the next monster in the room: its mode goes back to the Cairn as soon as nothing is on us (floor 119: it walked over to two Seedlings instead of the Cairn).\n- **Changed**: Kirtimukha (120) with a tank: one hornet of each pair dies, the other is always left to its Final Sting; only HP under 78% (the sting takes 70%) sends us after it too. Waiting for a defensive to be ready sent us after both, and the sting landed anyway.\n- **Improved**: With no trap-free way somewhere, a way past one possible trap spot that wakes no sleeping monster is taken before leaving it to VBM, which walks right past them."
   }
 ]
