@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 358,
+    "DownloadCount": 359,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -67,7 +67,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 365,
+    "DownloadCount": 367,
     "LastUpdate": 1793231688,
     "CategoryTags": [
       "ui",
@@ -106,7 +106,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 399,
+    "DownloadCount": 400,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -145,7 +145,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
-    "DownloadCount": 176,
+    "DownloadCount": 177,
     "LastUpdate": 1796944221,
     "CategoryTags": [
       "social",
@@ -159,7 +159,7 @@
     "Author": "GitHixy",
     "Name": "AutoPalace",
     "InternalName": "AutoPalace",
-    "AssemblyVersion": "0.3.88.0",
+    "AssemblyVersion": "0.3.89.0",
     "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo title run from floor 1 to 200, set after set, the save kept between sessions. No practice or farming sets: the aetherpool grows on the way.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It keeps to what has proven safe, and tries a faster style only after a clean floor at full health.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus vnavmesh to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPalace",
@@ -180,17 +180,17 @@
     "Punchline": "Press Start. Climb the Palace of the Dead alone, floor 1 to 200.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.88.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.88.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.88.0/latest.zip",
-    "DownloadCount": 461,
-    "LastUpdate": 1797649615,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.89.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.89.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.89.0/latest.zip",
+    "DownloadCount": 465,
+    "LastUpdate": 1797686766,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Shared tuning, Kirtimukha, Cairn walks\n\n- **New**: The emergency HP (when emergency pomanders go up) and a tank's pack size are now shared: every set blends what you learned on your own runs with what other players learned. Theirs weighs like ten floors and yours like the floors you played there, so a new player starts from the community and an experienced one keeps to its own.\n- **Changed**: Shared knowledge is downloaded every two hours (was four).\n- **Fixed**: With the Cairn open, a fight that ends no longer leaves VBM hunting the next monster in the room: its mode goes back to the Cairn as soon as nothing is on us (floor 119: it walked over to two Seedlings instead of the Cairn).\n- **Changed**: Kirtimukha (120) with a tank: one hornet of each pair dies, the other is always left to its Final Sting; only HP under 78% (the sting takes 70%) sends us after it too. Waiting for a defensive to be ready sent us after both, and the sting landed anyway.\n- **Improved**: With no trap-free way somewhere, a way past one possible trap spot that wakes no sleeping monster is taken before leaving it to VBM, which walks right past them."
+    "Changelog": "## Unstuck walks, boss potions, Nybeth and Spurge\n\n- **Fixed**: Stuck twice at the same spot (VBM steering for a monster it can't reach): that monster is skipped for the floor and we walk to the next safe one ourselves, or to the Cairn if it's open. Floor 133 lost seven minutes to this and the set ran out of time on 140.\n- **Fixed**: Boss fights: the potion that keeps the regen going is drunk under 80% HP, not 97%. Kept on its recast all fight, it couldn't be drunk at 42%, 25% and 10% against Nybeth (floor 100, twice).\n- **Changed**: Nybeth with a tank: the boss stays the target and Corses die once they're in reach, no walking after each one (tanks took 635 s there against 290 s for the other roles).\n- **Fixed**: Spurge (20): no Lust (8 deaths in 150 fights with it, 1 in 85 without), and every role but a tank steps out of the hornets' reach before each Final Sting on the boss floor too.\n- **New**: A potion before a hornet's Final Sting when HP is under 75%, and a refused potion now logs when it's ready again."
   }
 ]
