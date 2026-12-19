@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 353,
+    "DownloadCount": 354,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -67,7 +67,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 361,
+    "DownloadCount": 362,
     "LastUpdate": 1793231688,
     "CategoryTags": [
       "ui",
@@ -106,7 +106,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 395,
+    "DownloadCount": 396,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -145,7 +145,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
-    "DownloadCount": 172,
+    "DownloadCount": 173,
     "LastUpdate": 1796944221,
     "CategoryTags": [
       "social",
@@ -159,7 +159,7 @@
     "Author": "GitHixy",
     "Name": "AutoPalace",
     "InternalName": "AutoPalace",
-    "AssemblyVersion": "0.3.86.0",
+    "AssemblyVersion": "0.3.87.0",
     "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- A campaign that knows what it's after: it farms floors 51-60 for aetherpool first, then goes for the solo 1-200 run, and comes back to farm when the next floors need stronger gear.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It experiments on practice runs and plays it safe on the real one.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus vnavmesh to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. Everything it learns stays on your computer.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPalace",
@@ -180,17 +180,17 @@
     "Punchline": "Press Start. Climb the Palace of the Dead alone, floor 1 to 200.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.86.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.86.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.86.0/latest.zip",
-    "DownloadCount": 414,
-    "LastUpdate": 1797629541,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.87.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.87.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.87.0/latest.zip",
+    "DownloadCount": 417,
+    "LastUpdate": 1797647166,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Safer tank pulls, Kirtimukha, pomander cards\n\n- **Changed**: Overlay: pomander cards are taller, with a bigger icon and the name under it.\n- **Changed**: The Cairn gauge has eight notches: floors 82, 89 and 96 needed 7 kills, floor 95 needed 8, and the 8th kill always opens it (the Cairn's stage reaches the top a notch a kill). Floor 116 opened on the 2nd: the stretch where it can open now starts there.\n- **New**: Overlay: a pomander's card glows for a moment when one is gained (green) or used (its own colour).\n- **Fixed**: In a fight, no more walking up to a far target with sleeping monsters around it (floor 108: a Ladybug 38 y off brought three more, five on us): a closer one in the fight goes first, or we wait for it to come.\n- **Fixed**: Kirtimukha (120) with a tank: the second hornet is left to its Final Sting only with HP at 85%+ and a defensive ready, otherwise both die (a Dark Knight took 70% of its HP from each sting, down to 18%); and Rampart or the big defensive goes up 4 s before a sting on the hornet's clock, since a stun hides the cast.\n- **Fixed**: Tanks pull nothing more in under Item Penalty (no potions to fall back on), while a monster is berserk, or under 85% HP with a big defensive on cooldown (floor 128: HP down to 1%, Living Dead saved it)."
+    "Changelog": "## Ah Puch, leaderboards, title run only\n\n- **Fixed**: A tank with five or more monsters on us uses Witching at once, whatever the HP (floor 134: two became eight with nothing pulled in, and Witching waited for the HP to drop).\n- **Fixed**: Ah Puch (140) and Ixtab (40): when the boss casts Scream with an add still up, the add's Tornado follows (72-100% of max HP) while Scream's Fear stops every action. Tanks now put their defensives and, if needed, the invulnerability up during the Scream cast (community data: 5 tank deaths in 23 Ah Puch fights, all to Tornado).\n- **Changed**: Tisiphone (150): her Zombies are no longer chased across the room. One dies once it reaches us, the rest are left to her Blood Rain, and the time goes on the boss (fights took 15-20 minutes).\n- **New**: Overlay: a Leaderboards button (bottom right) with each job's three best title runs from every player, one per player and anonymous; yours is marked \"You\". Jobs with no runs say \"No data\". A fixed-size window that shows everything at once, with a refresh button on the right of the header.\n- **Changed**: Shorter play-style names: Direct (only what opens the Cairn), Level, Clear, Pull 2, Pull 3. The plan line is short tags: proven / trial, level cap, danger near, behind time, overdue, 101+: Cairn only, packs.\n- **Changed**: Settings: \"Careful experiments on the title run\" and \"Experiment on practice runs\" are gone (always on), and so is the \"practice uses slot 2\" note.\n- **Changed**: Only the title run is played now: no more practice sets to farm aetherpool or potsherds. With fewer Sustaining Potions than the minimum to start a set it stops and says so. The farming setting and the aetherpool sliders are gone, and only the title run's save slot is used.\n- **Fixed**: Tank packs: the pull no longer drops to one at a time as soon as a pack is touched. Only a monster that really breaks packs does it now (one death in fifteen meetings, or under half HP on average, or three players killed); before, any monster that had ever killed us once counted, the Palace Sprite included.\n- **Improved**: Overlay: it no longer jumps up and down as badges and timers come and go. It grows at once and shrinks only after six seconds, with the buttons kept at the bottom.\n- **New**: The floor maps now record the monsters that join a fight on their own: how far away they were, whether they were wandering, and when. The log says it too (\"... joined the fight on its own from 18y away\")."
   }
 ]
