@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 403,
+    "DownloadCount": 404,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -67,7 +67,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 415,
+    "DownloadCount": 416,
     "LastUpdate": 1793231688,
     "CategoryTags": [
       "ui",
@@ -106,7 +106,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 451,
+    "DownloadCount": 453,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -145,7 +145,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
-    "DownloadCount": 218,
+    "DownloadCount": 219,
     "LastUpdate": 1796944221,
     "CategoryTags": [
       "social",
@@ -183,7 +183,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.110.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.110.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.110.0/latest.zip",
-    "DownloadCount": 848,
+    "DownloadCount": 857,
     "LastUpdate": 1797985973,
     "CategoryTags": [
       "duty",
@@ -197,7 +197,7 @@
     "Author": "GitHixy",
     "Name": "AutoOrthos",
     "InternalName": "AutoOrthos",
-    "AssemblyVersion": "0.1.2.0",
+    "AssemblyVersion": "0.1.3.0",
     "Description": "AutoOrthos runs Eureka Orthos for you, solo, from the moment you press Start: it travels to Mor Dhona, talks to Khatun, picks and resets save slots, enters, fights, uses protomanders, steps on the Pylon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Khatun's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which protomanders save the day.\n- Protomanders used on purpose: Witching and Storms when a pull goes wrong, Storms on Dread Beasts, Steel, Strength and Lethargy before bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Raising kept armed.\n- Orthos Potions bought at the synthesis node when they run low.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all ten Orthos bosses), plus vnavmesh to walk around Mor Dhona.\n- The same core as AutoPalace: walking, traps, fights, learning and maps improve for both.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autoorthos (or /aorth), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoOrthos plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoOrthos",
@@ -218,17 +218,17 @@
     "Punchline": "Press Start. Climb Eureka Orthos alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.2.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.2.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 8,
-    "LastUpdate": 1797989986,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.3.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.3.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.3.0/latest.zip",
+    "DownloadCount": 10,
+    "LastUpdate": 1797992816,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Traps seen, packs survived\n\n- **Fixed**: After a Protomander of Sight the landmines and the other traps shared with the Palace are recognised. Only the owlet trap was, so walks went straight over the rest.\n- **Fixed**: Dodges go round known trap spots when there's a clear way out.\n- **Fixed**: Protomanders used in the middle of a fight no longer get dropped by the game right after another action.\n- **Fixed**: Heading for the Pylon, it no longer starts a fight with a sleeping monster as the last one dies.\n- **Fixed**: The Orthoknight's blast after Electromagnetism is stepped out of even when immune to the pull.\n- **Improved**: Hyper-Potions go by how many are in the bag: with ten or more, drunk under 80% HP in a fight and under 70% while recovering. The last two are kept for half HP.\n- **Improved**: From floor 31 a spare Steel and a spare Strength are used for the packs; the last of each stays for the boss.\n- **Improved**: Tanks with plenty of Hyper-Potions keep pulling packs with one big defensive ready.\n- **Fixed**: A death is put down to the monster whose cast landed, not the one being hit."
+    "Changelog": "## Safer dodges from floor 31 on\n\n- **Fixed**: Cones out of a monster's back (the Bergthurs's Elbow Drop) are dodged from the front. The dodge used to walk right into them.\n- **Fixed**: A circle landing on you during a dodge (the Huwasi's Boulder Toss) is stepped out of first.\n- **Fixed**: A hiding spot with a wall in the way is given up for another one.\n- **Fixed**: Waiting clear of a cast no longer counts as being stuck, which walked you back into it.\n- **Fixed**: Interrupts and stuns wait for the previous action to finish, so the game no longer drops them.\n- **Improved**: Several casts at once, like two chimeras' Voices, are dodged to one spot safe from all of them.\n- **Improved**: When every way out crosses a trap shown by Sight, a small hit is taken instead.\n- **Improved**: One protomander per pack: Storms alone on four or more monsters when there's one to spare, not a Witching first.\n- **New**: Arm's Length or Surecast against Twintania's Clone's Turbine on floor 40."
   }
 ]
