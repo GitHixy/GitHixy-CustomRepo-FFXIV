@@ -197,7 +197,7 @@
     "Author": "GitHixy",
     "Name": "AutoOrthos",
     "InternalName": "AutoOrthos",
-    "AssemblyVersion": "0.1.10.0",
+    "AssemblyVersion": "0.1.11.0",
     "Description": "AutoOrthos runs Eureka Orthos for you, solo, from the moment you press Start: it travels to Mor Dhona, talks to Khatun, picks and resets save slots, enters, fights, uses protomanders, steps on the Pylon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Khatun's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which protomanders save the day.\n- Protomanders used on purpose: Witching and Storms when a pull goes wrong, Storms on Dread Beasts, Steel, Strength and Lethargy before bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Raising kept armed.\n- Orthos Potions bought at the synthesis node when they run low.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all ten Orthos bosses), plus vnavmesh to walk around Mor Dhona.\n- The same core as AutoPalace: walking, traps, fights, learning and maps improve for both.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autoorthos (or /aorth), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoOrthos plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoOrthos",
@@ -218,17 +218,17 @@
     "Punchline": "Press Start. Climb Eureka Orthos alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.10.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.10.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.10.0/latest.zip",
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.11.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.11.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.11.0/latest.zip",
     "DownloadCount": 38,
-    "LastUpdate": 1798025163,
+    "LastUpdate": 1798025767,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## No more waiting at a closed Pylon\n\n- **Fixed**: With nothing left to fight nearby and the Pylon still closed, it goes on to a room it hasn't seen. Before, it could stand there until the hour ran out.\n- **Fixed**: Cover from Ecliptic Meteor and the like comes before stepping out of smaller blasts.\n- **Fixed**: Hiding spots are judged from the ground you stand on, not from inside the mound under it.\n- **Improved**: The Pylon's place is guessed from Orthos's own room size, so the way there is chosen better."
+    "Changelog": "## Over the low ones\n\n- **Fixed**: Stopped by something low, like the foot of a staircase, it jumps over it. On floor 9 it could stay stuck there for minutes.\n- **Improved**: Stopped by something solid the navmesh doesn't know, it remembers the place and plans a way round it."
   }
 ]
