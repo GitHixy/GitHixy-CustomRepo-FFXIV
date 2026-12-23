@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 428,
+    "DownloadCount": 430,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -67,7 +67,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 440,
+    "DownloadCount": 442,
     "LastUpdate": 1793231688,
     "CategoryTags": [
       "ui",
@@ -106,7 +106,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 481,
+    "DownloadCount": 483,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -145,7 +145,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
-    "DownloadCount": 242,
+    "DownloadCount": 244,
     "LastUpdate": 1796944221,
     "CategoryTags": [
       "social",
@@ -183,7 +183,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.115.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.115.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.115.0/latest.zip",
-    "DownloadCount": 932,
+    "DownloadCount": 954,
     "LastUpdate": 1798055863,
     "CategoryTags": [
       "duty",
@@ -197,7 +197,7 @@
     "Author": "GitHixy",
     "Name": "AutoOrthos",
     "InternalName": "AutoOrthos",
-    "AssemblyVersion": "0.1.22.0",
+    "AssemblyVersion": "0.1.23.0",
     "Description": "AutoOrthos runs Eureka Orthos for you, solo, from the moment you press Start: it travels to Mor Dhona, talks to Khatun, picks and resets save slots, enters, fights, uses protomanders, steps on the Pylon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Khatun's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which protomanders save the day.\n- Protomanders used on purpose: Witching and Storms when a pull goes wrong, Storms on Dread Beasts, Steel, Strength and Lethargy before bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Raising kept armed.\n- Orthos Potions bought at the synthesis node when they run low.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all ten Orthos bosses), plus vnavmesh to walk around Mor Dhona.\n- The same core as AutoPalace: walking, traps, fights, learning and maps improve for both.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autoorthos (or /aorth), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoOrthos plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoOrthos",
@@ -218,17 +218,17 @@
     "Punchline": "Press Start. Climb Eureka Orthos alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.22.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.22.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.22.0/latest.zip",
-    "DownloadCount": 90,
-    "LastUpdate": 1798055873,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.23.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.23.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.23.0/latest.zip",
+    "DownloadCount": 94,
+    "LastUpdate": 1798059529,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Ready in a moment\n\n- **New**: Overlay: a thin bar under a potion's name fills up while it recharges, and goes away once it's ready.\n- **New**: The plugin site counts the runs going on right now. The plugin tells it when yours starts or stops and every 2 minutes in between, with a random id and nothing about your character. \"Share anonymous stats\" turns it off."
+    "Changelog": "## Stay in cover\n\n- **Fixed**: In cover from a big attack like Ecliptic Meteor, VBM no longer walks you back out before it goes off.\n- **Fixed**: The target no longer flickers on the way to an Accursed Hoard or the Pylon: VBM kept taking one the plugin had just let go.\n- **Fixed**: An Accursed Hoard with no trap-free way to it is looked at again from further on, instead of being given up for the whole floor.\n- **Fixed**: Hyper-Potions drunk in the middle of an attack are counted.\n- **New**: A \"More plugins\" page: the other deep dungeon plugins, the engine they share, and what donations go towards."
   }
 ]
