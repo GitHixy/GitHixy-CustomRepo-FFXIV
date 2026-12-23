@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 420,
+    "DownloadCount": 421,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -67,7 +67,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 432,
+    "DownloadCount": 433,
     "LastUpdate": 1793231688,
     "CategoryTags": [
       "ui",
@@ -106,7 +106,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 470,
+    "DownloadCount": 471,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -145,7 +145,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.3.2.0/latest.zip",
-    "DownloadCount": 234,
+    "DownloadCount": 235,
     "LastUpdate": 1796944221,
     "CategoryTags": [
       "social",
@@ -159,7 +159,7 @@
     "Author": "GitHixy",
     "Name": "AutoPalace",
     "InternalName": "AutoPalace",
-    "AssemblyVersion": "0.3.110.0",
+    "AssemblyVersion": "0.3.111.0",
     "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo title run from floor 1 to 200, set after set, the save kept between sessions. No practice or farming sets: the aetherpool grows on the way.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It keeps to what has proven safe, and tries a faster style only after a clean floor at full health.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus vnavmesh to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPalace",
@@ -180,24 +180,24 @@
     "Punchline": "Press Start. Climb the Palace of the Dead alone, floor 1 to 200.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.110.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.110.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.110.0/latest.zip",
-    "DownloadCount": 913,
-    "LastUpdate": 1797985973,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.111.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.111.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.111.0/latest.zip",
+    "DownloadCount": 908,
+    "LastUpdate": 1798043298,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Dodges that keep walking\n\n- **Fixed**: Dodging a monster's move no longer stutters: the walk was stopped and started again several times a second, so the character barely moved and often took the hit.\n- **Fixed**: When the spot behind a wall can't be reached, the run to open ground is kept until the cast ends.\n- **Improved**: With the Cairn open, tanks taking packs walk round the monsters on the way instead of through them.\n- **Improved**: Behind the set's clock and the Cairn open: straight there, no coffer detour."
+    "Changelog": "## Walls, and who's asleep behind them\n\n- **New**: Ranged jobs, casters and healers no longer back up into sleeping monsters: near one's reach they turn round, to a clear spot still in range of the target.\n- **Improved**: Dodges go by the attack's real size and no farther, in any direction that's open: round walls and possible traps, out of several casts at once, and to the side without sleeping monsters when there's time.\n- **Improved**: Hiding from a cast that covers the room: the way to cover is worked out step by step round the walls, or out of its range.\n- **Fixed**: A walk stopped by a wall looks for a way round it and remembers the place. Low obstacles are jumped over.\n- **Fixed**: Time spent hitting a monster no longer counts as being stuck: fewer needless walks over possible traps.\n- **Improved**: Gazes: you fight on until the last second and a half of the cast, and one that only reaches the front is left by the side.\n- **Improved**: A DPS kills what it meets until the Cairn opens. The monsters it skipped used to join the next fight.\n- **Fixed**: Item Penalty: one monster at a time for every job, not just tanks.\n- **Fixed**: Silver coffers stay closed during a fight and on low HP: one can blow up for 70% of your HP.\n- **New**: With the Cairn open, a coffer with no monster around it is opened when it's a short detour.\n- **Improved**: A death is put down to the attack that landed, not to the monster you were hitting."
   },
   {
     "Author": "GitHixy",
     "Name": "AutoOrthos",
     "InternalName": "AutoOrthos",
-    "AssemblyVersion": "0.1.16.0",
+    "AssemblyVersion": "0.1.17.0",
     "Description": "AutoOrthos runs Eureka Orthos for you, solo, from the moment you press Start: it travels to Mor Dhona, talks to Khatun, picks and resets save slots, enters, fights, uses protomanders, steps on the Pylon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Khatun's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which protomanders save the day.\n- Protomanders used on purpose: Witching and Storms when a pull goes wrong, Storms on Dread Beasts, Steel, Strength and Lethargy before bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Raising kept armed.\n- Orthos Potions bought at the synthesis node when they run low.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all ten Orthos bosses), plus vnavmesh to walk around Mor Dhona.\n- The same core as AutoPalace: walking, traps, fights, learning and maps improve for both.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autoorthos (or /aorth), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoOrthos plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoOrthos",
@@ -218,17 +218,17 @@
     "Punchline": "Press Start. Climb Eureka Orthos alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.16.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.16.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.16.0/latest.zip",
-    "DownloadCount": 67,
-    "LastUpdate": 1798041811,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.17.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.17.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.17.0/latest.zip",
+    "DownloadCount": 69,
+    "LastUpdate": 1798043284,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Mind who's behind you\n\n- **New**: Ranged jobs, casters and healers no longer back up into sleeping monsters: near one's reach they turn round, to a clear spot still in range of the target.\n- **Improved**: Dodges go to the side without sleeping monsters when the cast leaves time for it.\n- **Improved**: A DPS kills what it meets until the Pylon opens. The monsters it skipped used to join the next fight.\n- **Fixed**: Hyper-Potions on bosses: a Gemdraught at the start shares their cooldown and kept them out for most of the fight.\n- **Fixed**: Item Penalty: with two Protomanders of Serenity or more, one lifts it on any floor. Without, it's one monster at a time.\n- **Fixed**: Every place where a wall stopped a walk is remembered, so the next way round is a different one."
+    "Changelog": "## A longer way round\n\n- **Fixed**: Turning round near sleeping monsters goes farther. Short turns left you back at the same spot seconds later, again and again.\n- **Fixed**: With the Pylon open, turning round never takes you away from it."
   }
 ]
