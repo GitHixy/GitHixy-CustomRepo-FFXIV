@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 452,
+    "DownloadCount": 454,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -67,7 +67,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 464,
+    "DownloadCount": 466,
     "LastUpdate": 1793231688,
     "CategoryTags": [
       "ui",
@@ -106,7 +106,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 507,
+    "DownloadCount": 509,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -145,7 +145,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
-    "DownloadCount": 270,
+    "DownloadCount": 273,
     "LastUpdate": 1798060135,
     "CategoryTags": [
       "social",
@@ -159,7 +159,7 @@
     "Author": "GitHixy",
     "Name": "AutoPalace",
     "InternalName": "AutoPalace",
-    "AssemblyVersion": "0.3.127.0",
+    "AssemblyVersion": "0.3.128.0",
     "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo title run from floor 1 to 200, set after set, the save kept between sessions. No practice or farming sets: the aetherpool grows on the way.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It keeps to what has proven safe, and tries a faster style only after a clean floor at full health.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus vnavmesh to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPalace",
@@ -180,18 +180,18 @@
     "Punchline": "Press Start. Climb the Palace of the Dead alone, floor 1 to 200.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.127.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.127.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.127.0/latest.zip",
-    "DownloadCount": 1069,
-    "LastUpdate": 1798136039,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.128.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.128.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.128.0/latest.zip",
+    "DownloadCount": 1041,
+    "LastUpdate": 1798138154,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Stand still and shoot\n\n- **Fixed**: Pulling a monster out of a group from range, casters, healers and ranged jobs kept walking into the group. They now really stand still until the shot has landed.\n- **Improved**: They only shoot once the monster is in sight, instead of waiting behind a wall.\n- **Fixed**: A Red Mage halfway through its combo did nothing while its target was out of reach."
+    "Changelog": "## Ah Puch's Followers\n\n- **Improved**: Ah Puch (floor 140), tanks: the strong hits are saved for his Followers, which come on a fixed clock, so that both die before the Scream. In the recorded deaths the second was still alive, and its Tornado hits for 99,999.\n- **Fixed**: Ah Puch and Ixtab (floor 40), tanks: the invulnerability went up too early and could run out just before the Shadow Flare. It now covers both the Tornado and the Shadow Flare, whatever defensives are up.\n- **Fixed**: Running to one of Ah Puch's Followers went straight through the burning puddles on the ground, up to 70% of max HP. The way now goes round them."
   },
   {
     "Author": "GitHixy",
@@ -221,7 +221,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.39.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.39.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.39.0/latest.zip",
-    "DownloadCount": 195,
+    "DownloadCount": 205,
     "LastUpdate": 1798136020,
     "CategoryTags": [
       "duty",
