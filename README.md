@@ -5,6 +5,7 @@
   <img src="https://raw.githubusercontent.com/GitHixy/ProAutoInviter/main/icon.png" alt="ProAutoInviter" width="64" height="64">
   <img src="https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png" alt="AutoPalace" width="64" height="64">
   <img src="https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png" alt="AutoOrthos" width="64" height="64">
+  <img src="https://raw.githubusercontent.com/GitHixy/AutoHeaven/main/icon.png" alt="AutoHeaven" width="64" height="64">
 </p>
 
 # GitHixy's Dalamud Plugins
