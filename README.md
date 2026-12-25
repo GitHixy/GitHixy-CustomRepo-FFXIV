@@ -42,8 +42,8 @@ Add it once and you can install, and get automatic updates for, every plugin lis
 | <img src="https://raw.githubusercontent.com/GitHixy/Aethermeter/main/icon.png" width="40"> | [**Aethermeter**](https://github.com/GitHixy/Aethermeter) | A damage and healing meter that lives inside the game. |
 | <img src="https://raw.githubusercontent.com/GitHixy/ProAutoInviter/main/icon.png" width="40"> | [**ProAutoInviter**](https://github.com/GitHixy/ProAutoInviter) | Invite the people who ask for a party, and only them. |
 | <img src="https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png" width="40"> | [**AutoPalace**](https://github.com/GitHixy/AutoPalace) | A bot that climbs the Palace of the Dead solo, floor 1 to 200. ⚠️ Not recommended, see below. |
-| <img src="https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png" width="40"> | [**AutoOrthos**](https://github.com/GitHixy/AutoOrthos) | The same bot for Eureka Orthos, solo, floor 1 to 100. ⚠️ Not recommended, see below. |
 | <img src="https://raw.githubusercontent.com/GitHixy/AutoHeaven/main/icon.png" width="40"> | [**AutoHeaven**](https://github.com/GitHixy/AutoHeaven) | The same bot for Heaven-on-High, solo, floor 1 to 100. ⚠️ Not recommended, see below. |
+| <img src="https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png" width="40"> | [**AutoOrthos**](https://github.com/GitHixy/AutoOrthos) | The same bot for Eureka Orthos, solo, floor 1 to 100. ⚠️ Not recommended, see below. |
 
 > [!IMPORTANT]
 > **ProAutoInviter acts for you.** Unlike the other plugins here, which are purely visual, it sends party invites on your behalf when someone's chat message matches your keywords. That's why it lives only in this repository and will never be on the official one. It never writes in chat and it's off in PvP. Use it with common sense.
