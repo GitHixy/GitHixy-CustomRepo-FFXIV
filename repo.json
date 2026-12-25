@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 480,
+    "DownloadCount": 482,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -66,7 +66,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
-    "DownloadCount": 505,
+    "DownloadCount": 508,
     "LastUpdate": 1798157848,
     "CategoryTags": [
       "ui",
@@ -105,7 +105,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 540,
+    "DownloadCount": 542,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -144,7 +144,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
-    "DownloadCount": 298,
+    "DownloadCount": 300,
     "LastUpdate": 1798060135,
     "CategoryTags": [
       "social",
@@ -182,7 +182,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.140.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.140.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.140.0/latest.zip",
-    "DownloadCount": 1071,
+    "DownloadCount": 1085,
     "LastUpdate": 1798238210,
     "CategoryTags": [
       "duty",
@@ -220,7 +220,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.51.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.51.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.51.0/latest.zip",
-    "DownloadCount": 335,
+    "DownloadCount": 345,
     "LastUpdate": 1798238206,
     "CategoryTags": [
       "duty",
@@ -234,7 +234,7 @@
     "Author": "GitHixy",
     "Name": "AutoHeaven",
     "InternalName": "AutoHeaven",
-    "AssemblyVersion": "0.1.6.0",
+    "AssemblyVersion": "0.1.7.0",
     "Description": "AutoHeaven runs Heaven-on-High for you, solo, from the moment you press Start: it travels to Onokoro, talks to Kyusei, picks and resets save slots, enters, fights, uses pomanders and magicite, steps on the Beacon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Kyusei's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100 for Lone Hero, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day.\n- Pomanders used on purpose: Witching, Petrification and Frailty when a pull goes wrong, Concealment past a dangerous monster, Steel and Strength before bosses and on the last thirty floors, Sight and Safety where traps kill, Raising kept armed.\n- Magicite saved for the floors that end runs, and an Elder Magicite for the last boss.\n- Empyrean Potions bought from the Confederate custodian when they run low, and drunk freely from floor 71.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all nine bosses), plus vnavmesh to walk around Onokoro.\n- The same core as AutoPalace and AutoOrthos: walking, traps, fights, learning and maps improve for all of them.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autoheaven (or /aheav), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoHeaven plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoHeaven",
@@ -255,17 +255,17 @@
     "Punchline": "Press Start. Climb Heaven-on-High alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoHeaven/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.6.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.6.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.6.0/latest.zip",
-    "DownloadCount": 47,
-    "LastUpdate": 1798237995,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.7.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.7.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.7.0/latest.zip",
+    "DownloadCount": 56,
+    "LastUpdate": 1798240724,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## The hoard and its coffer\n\n- **Improved**: The Accursed Hoard's coffer is opened as soon as it's dug up, before anything else on the floor.\n- **Fixed**: The hoard counter goes up when that coffer is opened. In 0.1.5 it could stay where it was.\n- **Fixed**: A coffer with a possible trap on the way was given up for the whole floor. Now it's tried again from other places.\n- **Fixed**: A coffer left because monsters slept around it is taken once they're gone.\n- **Improved**: While resting, the bot doesn't drink a Super-Potion on top of a regen. On floors where HP doesn't come back by itself, it waits for a Super-Potion that's almost ready instead of using an Empyrean Potion."
+    "Changelog": "## Hit from across the room\n\n- **Fixed**: Between fights the bot stood still under an attack cast on it from afar. On floor 71 a Heavenly Ichijama killed it that way while it rested. Now it steps out at once, on every job.\n- **Improved**: Magicite is kept for real trouble: under 20% HP with one monster on us, under 40% with two or more.\n- **Improved**: Petrification is used on crowds, not to escape one or two monsters. While they're stone the bot goes from one to the next instead of resting.\n- **Improved**: Concealment gets you past monsters guarding an open exit, without a fight.\n- **Improved**: Floors without natural regen: the regen potion is used under 60% HP between fights, and jobs other than tanks pull pairs apart.\n- **Improved**: Standing in two attacks at once, the bot steps out sooner."
   }
 ]
