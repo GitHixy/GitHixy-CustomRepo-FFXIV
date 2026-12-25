@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 466,
+    "DownloadCount": 468,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -66,7 +66,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
-    "DownloadCount": 487,
+    "DownloadCount": 488,
     "LastUpdate": 1798157848,
     "CategoryTags": [
       "ui",
@@ -105,7 +105,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 526,
+    "DownloadCount": 528,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -144,7 +144,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
-    "DownloadCount": 285,
+    "DownloadCount": 286,
     "LastUpdate": 1798060135,
     "CategoryTags": [
       "social",
@@ -182,7 +182,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.137.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.137.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.137.0/latest.zip",
-    "DownloadCount": 1038,
+    "DownloadCount": 1059,
     "LastUpdate": 1798160917,
     "CategoryTags": [
       "duty",
@@ -220,7 +220,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.48.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.48.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.48.0/latest.zip",
-    "DownloadCount": 278,
+    "DownloadCount": 287,
     "LastUpdate": 1798160922,
     "CategoryTags": [
       "duty",
@@ -229,5 +229,43 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "Changelog": "## Deep tank packs stay careful\n\n- **Changed**: Tanks on the deep floors (Palace from 101, Orthos from 31): where all players' packs lose more than 4% of the floors, a pack is only taken with the big defensives ready, or one of them and potions to spare."
+  },
+  {
+    "Author": "GitHixy",
+    "Name": "AutoHeaven",
+    "InternalName": "AutoHeaven",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "AutoHeaven runs Heaven-on-High for you, solo, from the moment you press Start: it travels to Onokoro, talks to Kyusei, picks and resets save slots, enters, fights, uses pomanders and magicite, steps on the Beacon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Kyusei's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100 for Lone Hero, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day.\n- Pomanders used on purpose: Witching, Petrification and Frailty when a pull goes wrong, Concealment past a dangerous monster, Steel and Strength before bosses and on the last thirty floors, Sight and Safety where traps kill, Raising kept armed.\n- Magicite saved for the floors that end runs, and an Elder Magicite for the last boss.\n- Empyrean Potions bought from the Confederate custodian when they run low, and drunk freely from floor 71.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all nine bosses), plus vnavmesh to walk around Onokoro.\n- The same core as AutoPalace and AutoOrthos: walking, traps, fights, learning and maps improve for all of them.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autoheaven (or /aheav), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoHeaven plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/GitHixy/AutoHeaven",
+    "Tags": [
+      "deep dungeon",
+      "heaven-on-high",
+      "hoh",
+      "solo",
+      "automation",
+      "bossmod",
+      "vnavmesh"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Press Start. Climb Heaven-on-High alone, floor 1 to 100.",
+    "AcceptsFeedback": true,
+    "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoHeaven/main/icon.png",
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.0.0/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1798200881,
+    "CategoryTags": [
+      "duty",
+      "automation"
+    ],
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "Changelog": "## Heaven-on-High\n\n- **New**: Heaven-on-High solo, floors 1 to 100, on the same core as AutoPalace and AutoOrthos.\n- **New**: Kyusei's menus, save slots, every floor and boss, and the trip back for the next set, with one button.\n- **New**: Its own rules for pomanders and magicite: the last ones are kept for the floors that end runs.\n- **New**: Empyrean Potions bought from the Confederate custodian when they run low, and Max-Potions drunk as they drop.\n- **New**: Silver coffers off the way on floors 31-60, for the aetherpool, only close to full HP: some blow up."
   }
 ]
