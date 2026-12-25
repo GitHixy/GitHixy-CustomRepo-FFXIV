@@ -42,6 +42,7 @@ Add it once and you can install, and get automatic updates for, every plugin lis
 | <img src="https://raw.githubusercontent.com/GitHixy/ProAutoInviter/main/icon.png" width="40"> | [**ProAutoInviter**](https://github.com/GitHixy/ProAutoInviter) | Invite the people who ask for a party, and only them. |
 | <img src="https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png" width="40"> | [**AutoPalace**](https://github.com/GitHixy/AutoPalace) | A bot that climbs the Palace of the Dead solo, floor 1 to 200. ⚠️ Not recommended, see below. |
 | <img src="https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png" width="40"> | [**AutoOrthos**](https://github.com/GitHixy/AutoOrthos) | The same bot for Eureka Orthos, solo, floor 1 to 100. ⚠️ Not recommended, see below. |
+| <img src="https://raw.githubusercontent.com/GitHixy/AutoHeaven/main/icon.png" width="40"> | [**AutoHeaven**](https://github.com/GitHixy/AutoHeaven) | The same bot for Heaven-on-High, solo, floor 1 to 100. ⚠️ Not recommended, see below. |
 
 > [!IMPORTANT]
 > **ProAutoInviter acts for you.** Unlike the other plugins here, which are purely visual, it sends party invites on your behalf when someone's chat message matches your keywords. That's why it lives only in this repository and will never be on the official one. It never writes in chat and it's off in PvP. Use it with common sense.
@@ -50,6 +51,8 @@ Add it once and you can install, and get automatic updates for, every plugin lis
 > **AutoPalace is a bot, and I don't recommend using it.** It plays the Palace of the Dead for you, from Quarrymill to floor 200, which breaks Final Fantasy XIV's terms of service and can get an account banned. It's published as an experiment and will never be on the official repository. If you install it, it's at your own risk; don't discuss it in game. You can follow what it learns on [its page](https://githixypluginffxiv.vercel.app/plugins/autopalace).
 >
 > **AutoOrthos is the same bot for Eureka Orthos,** on the same core, and the same warning applies. [Its page](https://githixypluginffxiv.vercel.app/plugins/autoorthos).
+>
+> **AutoHeaven is the same bot for Heaven-on-High,** and the same warning applies. [Its page](https://githixypluginffxiv.vercel.app/plugins/autoheaven).
 
 > [!WARNING]
 > **Aethermeter: logs for FFLogs don't work yet.** FFLogs doesn't accept logs written by Aethermeter as valid, so they can't be used for rankings. I've contacted FF Logs about making them compliant, and I'll update this page when there's news. For ranked logs, keep using ACT or [IINACT](https://github.com/marzent/IINACT) for now.
