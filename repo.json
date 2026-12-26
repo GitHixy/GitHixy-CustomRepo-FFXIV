@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 497,
+    "DownloadCount": 498,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -66,7 +66,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
-    "DownloadCount": 527,
+    "DownloadCount": 529,
     "LastUpdate": 1798157848,
     "CategoryTags": [
       "ui",
@@ -105,7 +105,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 560,
+    "DownloadCount": 563,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -144,7 +144,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
-    "DownloadCount": 316,
+    "DownloadCount": 317,
     "LastUpdate": 1798060135,
     "CategoryTags": [
       "social",
@@ -182,7 +182,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.149.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.149.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.149.0/latest.zip",
-    "DownloadCount": 1103,
+    "DownloadCount": 1139,
     "LastUpdate": 1798289502,
     "CategoryTags": [
       "duty",
@@ -220,7 +220,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.59.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.59.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.59.0/latest.zip",
-    "DownloadCount": 441,
+    "DownloadCount": 459,
     "LastUpdate": 1798289502,
     "CategoryTags": [
       "duty",
@@ -258,7 +258,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.15.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.15.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.15.0/latest.zip",
-    "DownloadCount": 157,
+    "DownloadCount": 170,
     "LastUpdate": 1798289432,
     "CategoryTags": [
       "duty",
@@ -272,7 +272,7 @@
     "Author": "GitHixy",
     "Name": "AutoPilgrim",
     "InternalName": "AutoPilgrim",
-    "AssemblyVersion": "0.1.9.0",
+    "AssemblyVersion": "0.1.10.0",
     "Description": "AutoPilgrim runs Pilgrim's Traverse for you, solo, from the moment you press Start: it travels to Il Mheg, talks to Vanthau, picks and resets save slots, enters, fights, uses pomanders and incense, steps on the Pylon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Vanthau's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100 for The Enlightened, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day.\n- Pomanders used on purpose: Witching when a pull goes wrong, Steel, Strength and Haste before bosses, Purification when a trap takes your skills away, Devotion where its votive can still come, Sight and Safety where traps kill.\n- Incense with a plan: Barkbalm for the bosses and always one for floor 99, Poisonfruit and Mazeroot for lost fights and the last floors.\n- Votive candelabras lit on the way, and the transformations they give put to use.\n- Pilgrim's Potions bought from Ose Wyd when they run low, and drunk freely from floor 71.\n- A trap map of its own, made by the players: every trap a Pomander of Sight shows, or someone steps on, is there for everybody.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all ten bosses), plus vnavmesh to walk in Il Mheg.\n- The same core as AutoPalace, AutoOrthos and AutoHeaven: walking, traps, fights, learning and maps improve for all of them.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopilgrim (or /apil), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPilgrim plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPilgrim",
@@ -293,17 +293,17 @@
     "Punchline": "Press Start. Walk Pilgrim's Traverse alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPilgrim/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.9.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.9.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.9.0/latest.zip",
-    "DownloadCount": 55,
-    "LastUpdate": 1798292476,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.10.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.10.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.10.0/latest.zip",
+    "DownloadCount": 68,
+    "LastUpdate": 1798302979,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Don't move\n\n- **Fixed**: Passions' Heat (Invoked Succubus, 84-86): it stands perfectly still, with no target and no action, until the debuff that kills whoever moves is gone.\n- **Fixed**: Maul (Traverse Gnoll, 81-83): the interrupt is kept ready for it, and a tank's invulnerability goes up behind a wall too."
+    "Changelog": "## By candlelight\n\n- **Fixed**: Votive candelabras: it stands still from the moment the lighting starts, instead of interrupting it with another step.\n- **New**: A form given by a candelabra is dropped once the Pylon is open, to open a gold coffer or a useful silver one close by.\n- **Fixed**: Standing in a doorway with no trap around: it walks on to another monster or to the open Pylon the first time, instead of coming back to the same spot."
   }
 ]
