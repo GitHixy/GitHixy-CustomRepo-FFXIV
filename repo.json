@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 487,
+    "DownloadCount": 488,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -66,7 +66,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
-    "DownloadCount": 515,
+    "DownloadCount": 517,
     "LastUpdate": 1798157848,
     "CategoryTags": [
       "ui",
@@ -105,7 +105,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 548,
+    "DownloadCount": 549,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -144,7 +144,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
-    "DownloadCount": 305,
+    "DownloadCount": 306,
     "LastUpdate": 1798060135,
     "CategoryTags": [
       "social",
@@ -158,7 +158,7 @@
     "Author": "GitHixy",
     "Name": "AutoPalace",
     "InternalName": "AutoPalace",
-    "AssemblyVersion": "0.3.142.0",
+    "AssemblyVersion": "0.3.143.0",
     "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo title run from floor 1 to 200, set after set, the save kept between sessions. No practice or farming sets: the aetherpool grows on the way.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It keeps to what has proven safe, and tries a faster style only after a clean floor at full health.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus vnavmesh to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPalace",
@@ -179,24 +179,24 @@
     "Punchline": "Press Start. Climb the Palace of the Dead alone, floor 1 to 200.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.142.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.142.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.142.0/latest.zip",
-    "DownloadCount": 1111,
-    "LastUpdate": 1798252398,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.143.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.143.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.143.0/latest.zip",
+    "DownloadCount": 1064,
+    "LastUpdate": 1798264145,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Better footwork, fewer lost coffers\n\n- **Fixed**: The end of a run: the last floor counts as cleared as soon as its exit is used, and the duty is never left while the next floor is still loading.\n- **Fixed**: Goal set to floor 100: the game gives Lonely Explorer for a score past 100, so the run now goes on after that boss until it ends, instead of stopping there.\n- **Fixed**: A cone and a wide blast cast at the same time: the bot walks once to a spot safe from both, instead of turning back and forth between the two.\n- **Fixed**: Coffers: some were given up without even a look, after another one couldn't be reached. Each coffer now gets its own try.\n- **Improved**: A coffer waiting for a pomander to be used is opened before stopping to eat, and an empty room is left at once.\n- **Improved**: Attacks that hit one half of the room and then the other: the bot takes the free side and crosses over for the second half.\n- **Fixed**: Where the walking map has a gap, the bot walks straight on past it instead of standing there."
+    "Changelog": "## Better dodges, safer tanks\n\n- **Fixed**: Attacks that come in two parts: the bot no longer walks back in before the second one lands.\n- **Improved**: When two attacks overlap, it picks the way out that is clear of both, or stuns one of them.\n- **Improved**: Bosses up to floor 50: tanks and melee keep hitting until it's really time to move.\n- **Improved**: Interrupts and stuns are saved for the attacks that need them, and only used in reach.\n- **Fixed**: No more waiting in an empty room when possible traps surround the way on.\n- **Fixed**: A trip out for potions always comes back with some."
   },
   {
     "Author": "GitHixy",
     "Name": "AutoOrthos",
     "InternalName": "AutoOrthos",
-    "AssemblyVersion": "0.1.53.0",
+    "AssemblyVersion": "0.1.54.0",
     "Description": "AutoOrthos runs Eureka Orthos for you, solo, from the moment you press Start: it travels to Mor Dhona, talks to Khatun, picks and resets save slots, enters, fights, uses protomanders, steps on the Pylon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Khatun's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which protomanders save the day.\n- Protomanders used on purpose: Witching and Storms when a pull goes wrong, Storms on Dread Beasts, Steel, Strength and Lethargy before bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Raising kept armed.\n- Orthos Potions bought at the synthesis node when they run low.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all ten Orthos bosses), plus vnavmesh to walk around Mor Dhona.\n- The same core as AutoPalace: walking, traps, fights, learning and maps improve for both.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autoorthos (or /aorth), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoOrthos plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoOrthos",
@@ -217,24 +217,24 @@
     "Punchline": "Press Start. Climb Eureka Orthos alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.53.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.53.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.53.0/latest.zip",
-    "DownloadCount": 371,
-    "LastUpdate": 1798252392,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.54.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.54.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.54.0/latest.zip",
+    "DownloadCount": 389,
+    "LastUpdate": 1798264147,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Better footwork, fewer lost coffers\n\n- **Fixed**: The end of a run: the last floor counts as cleared as soon as its exit is used, and the duty is never left while the next floor is still loading.\n- **Improved**: After the boss of floor 99 the bot looks harder for the way on to 100, where the run is completed.\n- **Fixed**: A cone and a wide blast cast at the same time: the bot walks once to a spot safe from both, instead of turning back and forth between the two.\n- **Fixed**: Coffers: some were given up without even a look, after another one couldn't be reached. Each coffer now gets its own try.\n- **Improved**: A coffer waiting for a pomander to be used is opened before stopping to eat, and an empty room is left at once.\n- **Improved**: Attacks that hit one half of the room and then the other: the bot takes the free side and crosses over for the second half.\n- **Fixed**: Where the walking map has a gap, the bot walks straight on past it instead of standing there."
+    "Changelog": "## Better dodges, safer tanks\n\n- **Fixed**: Tanks use their upgraded defensives past level 82 and 92.\n- **Fixed**: Warriors no longer leap over a possible trap with Primal Rend.\n- **Fixed**: Attacks that come in two parts: the bot no longer walks back in before the second one lands.\n- **Improved**: When two attacks overlap, it picks the way out that is clear of both, or stuns one of them.\n- **Improved**: Bosses up to floor 50: tanks and melee keep hitting until it's really time to move.\n- **Improved**: Interrupts and stuns are saved for the attacks that need them, and only used in reach.\n- **Fixed**: No more waiting in an empty room when possible traps surround the way on.\n- **Fixed**: A trip out for potions always comes back with some."
   },
   {
     "Author": "GitHixy",
     "Name": "AutoHeaven",
     "InternalName": "AutoHeaven",
-    "AssemblyVersion": "0.1.9.0",
+    "AssemblyVersion": "0.1.10.0",
     "Description": "AutoHeaven runs Heaven-on-High for you, solo, from the moment you press Start: it travels to Onokoro, talks to Kyusei, picks and resets save slots, enters, fights, uses pomanders and magicite, steps on the Beacon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Kyusei's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100 for Lone Hero, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day.\n- Pomanders used on purpose: Witching, Petrification and Frailty when a pull goes wrong, Concealment past a dangerous monster, Steel and Strength before bosses and on the last thirty floors, Sight and Safety where traps kill, Raising kept armed.\n- Magicite saved for the floors that end runs, and an Elder Magicite for the last boss.\n- Empyrean Potions bought from the Confederate custodian when they run low, and drunk freely from floor 71.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all nine bosses), plus vnavmesh to walk around Onokoro.\n- The same core as AutoPalace and AutoOrthos: walking, traps, fights, learning and maps improve for all of them.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autoheaven (or /aheav), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoHeaven plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoHeaven",
@@ -255,24 +255,24 @@
     "Punchline": "Press Start. Climb Heaven-on-High alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoHeaven/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.9.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.9.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.9.0/latest.zip",
-    "DownloadCount": 85,
-    "LastUpdate": 1798252313,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.10.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.10.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.10.0/latest.zip",
+    "DownloadCount": 101,
+    "LastUpdate": 1798264061,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Better footwork, fewer lost coffers\n\n- **Fixed**: The end of a run: the last floor counts as cleared as soon as its exit is used, and the duty is never left while the next floor is still loading.\n- **Fixed**: A cone and a wide blast cast at the same time: the bot walks once to a spot safe from both, instead of turning back and forth between the two.\n- **Fixed**: Coffers: some were given up without even a look, after another one couldn't be reached. Each coffer now gets its own try.\n- **Improved**: A coffer waiting for a pomander to be used is opened before stopping to eat, and an empty room is left at once.\n- **Improved**: Attacks that hit one half of the room and then the other: the bot takes the free side and crosses over for the second half.\n- **Fixed**: Where the walking map has a gap, the bot walks straight on past it instead of standing there."
+    "Changelog": "## Better dodges, safer tanks\n\n- **Improved**: Tanks pull smaller packs from floor 61, where monsters hit much harder.\n- **Improved**: Regeneration potions from floor 71 are only used when the fight hurts.\n- **Fixed**: Attacks that come in two parts: the bot no longer walks back in before the second one lands.\n- **Improved**: When two attacks overlap, it picks the way out that is clear of both, or stuns one of them.\n- **Improved**: Bosses up to floor 50: tanks and melee keep hitting until it's really time to move.\n- **Improved**: Interrupts and stuns are saved for the attacks that need them, and only used in reach.\n- **Fixed**: No more waiting in an empty room when possible traps surround the way on.\n- **Fixed**: A trip out for potions always comes back with some."
   },
   {
     "Author": "GitHixy",
     "Name": "AutoPilgrim",
     "InternalName": "AutoPilgrim",
-    "AssemblyVersion": "0.1.2.0",
+    "AssemblyVersion": "0.1.3.0",
     "Description": "AutoPilgrim runs Pilgrim's Traverse for you, solo, from the moment you press Start: it travels to Il Mheg, talks to Vanthau, picks and resets save slots, enters, fights, uses pomanders and incense, steps on the Pylon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Vanthau's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100 for The Enlightened, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day.\n- Pomanders used on purpose: Witching when a pull goes wrong, Steel, Strength and Haste before bosses, Purification when a trap takes your skills away, Devotion where its votive can still come, Sight and Safety where traps kill.\n- Incense with a plan: Barkbalm for the bosses and always one for floor 99, Poisonfruit and Mazeroot for lost fights and the last floors.\n- Votive candelabras lit on the way, and the transformations they give put to use.\n- Pilgrim's Potions bought from Ose Wyd when they run low, and drunk freely from floor 71.\n- A trap map of its own, made by the players: every trap a Pomander of Sight shows, or someone steps on, is there for everybody.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all ten bosses), plus vnavmesh to walk in Il Mheg.\n- The same core as AutoPalace, AutoOrthos and AutoHeaven: walking, traps, fights, learning and maps improve for all of them.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopilgrim (or /apil), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPilgrim plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPilgrim",
@@ -293,17 +293,17 @@
     "Punchline": "Press Start. Walk Pilgrim's Traverse alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPilgrim/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.2.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.2.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 10,
-    "LastUpdate": 1798252318,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.3.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.3.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.3.0/latest.zip",
+    "DownloadCount": 18,
+    "LastUpdate": 1798264065,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Better footwork, fewer lost coffers\n\n- **Fixed**: Traverse Antlion (floors 47-49): the bot stays out of the way when its charge comes back.\n- **Improved**: Traverse Tolba (floors 43-46): fought one at a time and from range, up close only while it casts or is witched.\n- **Improved**: Tanks pull bigger packs while the anointed buff heals them.\n- **Fixed**: Some cone attacks were taken for blasts all around: the bot now gets behind them.\n- **Fixed**: The end of a run: the last floor counts as cleared as soon as its exit is used, and the duty is never left while the next floor is still loading.\n- **Improved**: After the boss of floor 99 the bot looks harder for the way on to 100, where the run is completed.\n- **Fixed**: A cone and a wide blast cast at the same time: the bot walks once to a spot safe from both, instead of turning back and forth between the two.\n- **Fixed**: Coffers: some were given up without even a look, after another one couldn't be reached. Each coffer now gets its own try.\n- **Improved**: A coffer waiting for a pomander to be used is opened before stopping to eat, and an empty room is left at once.\n- **Improved**: Attacks that hit one half of the room and then the other: the bot takes the free side and crosses over for the second half.\n- **Fixed**: Where the walking map has a gap, the bot walks straight on past it instead of standing there."
+    "Changelog": "## Better dodges, safer tanks\n\n- **Improved**: Ornamental Leafman (floor 10): Barkbalm, Steel, Strength and the Warrior's burst are used so its adds die before they enrage.\n- **Fixed**: Floors with a hidden map no longer stop the run.\n- **Improved**: Votive candelabras are lit on deep floors too, once the monsters asleep next to them are dead.\n- **Improved**: The bot moves away from monsters that blow up once dead.\n- **Fixed**: Tanks use their upgraded defensives past level 82 and 92.\n- **Fixed**: Warriors no longer leap over a possible trap with Primal Rend.\n- **Improved**: Tanks pull smaller packs from floor 61, where monsters hit much harder.\n- **Improved**: Regeneration potions from floor 71 are only used when the fight hurts.\n- **Fixed**: Attacks that come in two parts: the bot no longer walks back in before the second one lands.\n- **Improved**: When two attacks overlap, it picks the way out that is clear of both, or stuns one of them.\n- **Improved**: Bosses up to floor 50: tanks and melee keep hitting until it's really time to move.\n- **Improved**: Interrupts and stuns are saved for the attacks that need them, and only used in reach.\n- **Fixed**: No more waiting in an empty room when possible traps surround the way on.\n- **Fixed**: A trip out for potions always comes back with some."
   }
 ]
