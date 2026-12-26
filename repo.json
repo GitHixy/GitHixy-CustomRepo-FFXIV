@@ -267,5 +267,43 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "Changelog": "## Hit from across the room\n\n- **Fixed**: Between fights the bot stood still under an attack cast on it from afar. On floor 71 a Heavenly Ichijama killed it that way while it rested. Now it steps out at once, on every job.\n- **Improved**: Magicite is kept for real trouble: under 20% HP with one monster on us, under 40% with two or more.\n- **Improved**: Petrification is used on crowds, not to escape one or two monsters. While they're stone the bot goes from one to the next instead of resting.\n- **Improved**: Concealment gets you past monsters guarding an open exit, without a fight.\n- **Improved**: Floors without natural regen: the regen potion is used under 60% HP between fights, and jobs other than tanks pull pairs apart.\n- **Improved**: Standing in two attacks at once, the bot steps out sooner."
+  },
+  {
+    "Author": "GitHixy",
+    "Name": "AutoPilgrim",
+    "InternalName": "AutoPilgrim",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "AutoPilgrim runs Pilgrim's Traverse for you, solo, from the moment you press Start: it travels to Il Mheg, talks to Vanthau, picks and resets save slots, enters, fights, uses pomanders and incense, steps on the Pylon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Vanthau's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100 for The Enlightened, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day.\n- Pomanders used on purpose: Witching when a pull goes wrong, Steel, Strength and Haste before bosses, Purification when a trap takes your skills away, Devotion where its votive can still come, Sight and Safety where traps kill.\n- Incense with a plan: Barkbalm for the bosses and always one for floor 99, Poisonfruit and Mazeroot for lost fights and the last floors.\n- Votive candelabras lit on the way, and the transformations they give put to use.\n- Pilgrim's Potions bought from Ose Wyd when they run low, and drunk freely from floor 71.\n- A trap map of its own, made by the players: every trap a Pomander of Sight shows, or someone steps on, is there for everybody.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all ten bosses), plus vnavmesh to walk in Il Mheg.\n- The same core as AutoPalace, AutoOrthos and AutoHeaven: walking, traps, fights, learning and maps improve for all of them.\n\nGETTING STARTED\n\nInstall BossMod (VBM), vnavmesh and, for trap locations, Palantir. Type /autopilgrim (or /apil), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPilgrim plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/GitHixy/AutoPilgrim",
+    "Tags": [
+      "deep dungeon",
+      "pilgrim's traverse",
+      "pt",
+      "solo",
+      "automation",
+      "bossmod",
+      "vnavmesh"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Press Start. Walk Pilgrim's Traverse alone, floor 1 to 100.",
+    "AcceptsFeedback": true,
+    "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPilgrim/main/icon.png",
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.0.0/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1798245336,
+    "CategoryTags": [
+      "duty",
+      "automation"
+    ],
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "Changelog": "## Pilgrim's Traverse\n\n- **New**: Pilgrim's Traverse solo, floors 1 to 100, on the same core as AutoPalace, AutoOrthos and AutoHeaven.\n- **New**: Vanthau's menus, save slots, every floor and boss, and the trip back for the next set, with one button. A finished save is reset on its own.\n- **New**: Its own rules for pomanders and incense, used where they decide a fight and not just to empty a slot.\n- **New**: Votive candelabras: when the way is safe, the bot walks up to one and lights it for the next floor. The overlay shows the effect.\n- **New**: Pilgrim's Potions bought from Ose Wyd between sets when fewer than 20 are left, and Ultra-Potions drunk as they drop."
   }
 ]
