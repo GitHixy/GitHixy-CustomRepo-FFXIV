@@ -4,8 +4,9 @@
   <img src="https://raw.githubusercontent.com/GitHixy/Aethermeter/main/icon.png" alt="Aethermeter" width="64" height="64">
   <img src="https://raw.githubusercontent.com/GitHixy/ProAutoInviter/main/icon.png" alt="ProAutoInviter" width="64" height="64">
   <img src="https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png" alt="AutoPalace" width="64" height="64">
-  <img src="https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png" alt="AutoOrthos" width="64" height="64">
   <img src="https://raw.githubusercontent.com/GitHixy/AutoHeaven/main/icon.png" alt="AutoHeaven" width="64" height="64">
+  <img src="https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png" alt="AutoOrthos" width="64" height="64">
+  <img src="https://raw.githubusercontent.com/GitHixy/AutoPilgrim/main/icon.png" alt="AutoPilgrim" width="64" height="64">
 </p>
 
 # GitHixy's Dalamud Plugins
@@ -44,6 +45,7 @@ Add it once and you can install, and get automatic updates for, every plugin lis
 | <img src="https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png" width="40"> | [**AutoPalace**](https://github.com/GitHixy/AutoPalace) | A bot that climbs the Palace of the Dead solo, floor 1 to 200. ⚠️ Not recommended, see below. |
 | <img src="https://raw.githubusercontent.com/GitHixy/AutoHeaven/main/icon.png" width="40"> | [**AutoHeaven**](https://github.com/GitHixy/AutoHeaven) | The same bot for Heaven-on-High, solo, floor 1 to 100. ⚠️ Not recommended, see below. |
 | <img src="https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png" width="40"> | [**AutoOrthos**](https://github.com/GitHixy/AutoOrthos) | The same bot for Eureka Orthos, solo, floor 1 to 100. ⚠️ Not recommended, see below. |
+| <img src="https://raw.githubusercontent.com/GitHixy/AutoPilgrim/main/icon.png" width="40"> | [**AutoPilgrim**](https://github.com/GitHixy/AutoPilgrim) | The same bot for Pilgrim's Traverse, solo, floor 1 to 100. ⚠️ Not recommended, see below. |
 
 > [!IMPORTANT]
 > **ProAutoInviter acts for you.** Unlike the other plugins here, which are purely visual, it sends party invites on your behalf when someone's chat message matches your keywords. That's why it lives only in this repository and will never be on the official one. It never writes in chat and it's off in PvP. Use it with common sense.
@@ -54,6 +56,8 @@ Add it once and you can install, and get automatic updates for, every plugin lis
 > **AutoOrthos is the same bot for Eureka Orthos,** on the same core, and the same warning applies. [Its page](https://githixypluginffxiv.vercel.app/plugins/autoorthos).
 >
 > **AutoHeaven is the same bot for Heaven-on-High,** and the same warning applies. [Its page](https://githixypluginffxiv.vercel.app/plugins/autoheaven).
+>
+> **AutoPilgrim is the same bot for Pilgrim's Traverse,** and the same warning applies. [Its page](https://githixypluginffxiv.vercel.app/plugins/autopilgrim).
 
 > [!WARNING]
 > **Aethermeter: logs for FFLogs don't work yet.** FFLogs doesn't accept logs written by Aethermeter as valid, so they can't be used for rankings. I've contacted FF Logs about making them compliant, and I'll update this page when there's news. For ranked logs, keep using ACT or [IINACT](https://github.com/marzent/IINACT) for now.
