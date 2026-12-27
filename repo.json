@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 538,
+    "DownloadCount": 539,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -66,7 +66,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
-    "DownloadCount": 571,
+    "DownloadCount": 573,
     "LastUpdate": 1798157848,
     "CategoryTags": [
       "ui",
@@ -105,7 +105,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 609,
+    "DownloadCount": 610,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -144,7 +144,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
-    "DownloadCount": 353,
+    "DownloadCount": 354,
     "LastUpdate": 1798060135,
     "CategoryTags": [
       "social",
@@ -158,7 +158,7 @@
     "Author": "GitHixy",
     "Name": "AutoPalace",
     "InternalName": "AutoPalace",
-    "AssemblyVersion": "0.3.167.0",
+    "AssemblyVersion": "0.3.168.0",
     "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo title run from floor 1 to 200, set after set, the save kept between sessions. No practice or farming sets: the aetherpool grows on the way.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It keeps to what has proven safe, and tries a faster style only after a clean floor at full health.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus Mapping the Realm to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), Mapping the Realm and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPalace",
@@ -180,24 +180,24 @@
     "Punchline": "Press Start. Climb the Palace of the Dead alone, floor 1 to 200.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.167.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.167.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.167.0/latest.zip",
-    "DownloadCount": 975,
-    "LastUpdate": 1798401002,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.168.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.168.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.168.0/latest.zip",
+    "DownloadCount": 998,
+    "LastUpdate": 1798404449,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## A room of mimics\n\n- **Changed**: The pomander of Alteration was never used, so with three held the next one stayed in its coffer. On title runs one of three is now used when the next floor is among floors 21 to 98: it turns one room there into mimics or mandragoras. Never before a boss, never with a Flight, and not when the set runs late.\n- **Improved**: On a floor changed that way a Fortune goes first, so the mimics can leave coffers.\n- **Improved**: Tanks pull nothing more in while they fight a mimic.\n- **Improved**: The mandragoras an Alteration makes never attack first, so it no longer goes round them or counts them as guards."
+    "Changelog": "## Cinematic camera\n\n- **New**: Cinematic camera: pick a key in Settings, BossMod and feedback, and press it to film the bot. The camera cuts between seven kinds of shot. The interface goes away: what's left is the fight's numbers, your HP and the target's, and a panel with what the bot is doing. The key again brings everything back. It changes only the picture, not how the bot plays.\n- **Fixed**: With Mapping the Realm doing the walking, it could run into the wall beside a door and stay there. The map of the walls we draw for VBM showed the sides of a doorway as open ground: now only its middle is, and VBM goes through there. Reported by a player.\n- **Fixed**: Maps already drawn that way are drawn again on their own, once, the first time you're on those floors. VBM uses the new one from the next time you enter."
   },
   {
     "Author": "GitHixy",
     "Name": "AutoOrthos",
     "InternalName": "AutoOrthos",
-    "AssemblyVersion": "0.1.80.0",
+    "AssemblyVersion": "0.1.81.0",
     "Description": "AutoOrthos runs Eureka Orthos for you, solo, from the moment you press Start: it travels to Mor Dhona, talks to Khatun, picks and resets save slots, enters, fights, uses protomanders, steps on the Pylon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Khatun's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which protomanders save the day.\n- Protomanders used on purpose: Witching and Storms when a pull goes wrong, Storms on Dread Beasts, Steel, Strength and Lethargy before bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Raising kept armed.\n- Orthos Potions bought at the synthesis node when they run low.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all ten Orthos bosses), plus Mapping the Realm to walk around Mor Dhona.\n- The same core as AutoPalace: walking, traps, fights, learning and maps improve for both.\n\nGETTING STARTED\n\nInstall BossMod (VBM), Mapping the Realm and, for trap locations, Palantir. Type /autoorthos (or /aorth), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoOrthos plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoOrthos",
@@ -219,24 +219,24 @@
     "Punchline": "Press Start. Climb Eureka Orthos alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.80.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.80.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.80.0/latest.zip",
-    "DownloadCount": 624,
-    "LastUpdate": 1798397610,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.81.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.81.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.81.0/latest.zip",
+    "DownloadCount": 634,
+    "LastUpdate": 1798404443,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## The next room's gold\n\n- **Improved**: About a quarter of the gold coffers were in rooms it never walked into. With the exit open and at least 10 minutes to spare, it now fetches the free ones close by, for more protomanders. Only when no monster is asleep around them or on the way, and no possible trap either. Up to floor 30. Suggested by a player.\n- **Improved**: With three protomanders of Witching the next one stays in its coffer, and on many floors it held three without using any. Holding three, it now uses one on two monsters instead of waiting for three. Not while a tank takes packs. Suggested by a player.\n- **Changed**: Mapping the Realm (2.0 or later) now does the walking in place of vnavmesh. Install it, then turn vnavmesh off: the setup guide has its repository and reminds you when both are on. If you only have vnavmesh, everything works as before.\n- **New**: VBM draws the walls and pillars of a floor with vnavmesh, and without it would walk into them. With Mapping the Realm, the plugin now draws that map for it.\n- **New**: A badge in the overlay tells what walks and whether the ground here is ready (its mesh), still being built or missing.\n- **Fixed**: On the way to the open exit, a walk cut short by a fight counted as being stuck. After three of them it could stand still for up to a minute."
+    "Changelog": "## Cinematic camera\n\n- **New**: Cinematic camera: pick a key in Settings, BossMod and feedback, and press it to film the bot. The camera cuts between seven kinds of shot. The interface goes away: what's left is the fight's numbers, your HP and the target's, and a panel with what the bot is doing. The key again brings everything back. It changes only the picture, not how the bot plays.\n- **Fixed**: With Mapping the Realm doing the walking, it could run into the wall beside a door and stay there. The map of the walls we draw for VBM showed the sides of a doorway as open ground: now only its middle is, and VBM goes through there. Reported by a player.\n- **Fixed**: Maps already drawn that way are drawn again on their own, once, the first time you're on those floors. VBM uses the new one from the next time you enter.\n- **Improved**: Tanks pull nothing more in while they fight a mimic."
   },
   {
     "Author": "GitHixy",
     "Name": "AutoHeaven",
     "InternalName": "AutoHeaven",
-    "AssemblyVersion": "0.1.35.0",
+    "AssemblyVersion": "0.1.36.0",
     "Description": "AutoHeaven runs Heaven-on-High for you, solo, from the moment you press Start: it travels to Onokoro, talks to Kyusei, picks and resets save slots, enters, fights, uses pomanders and magicite, steps on the Beacon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Kyusei's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100 for Lone Hero, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day.\n- Pomanders used on purpose: Witching, Petrification and Frailty when a pull goes wrong, Concealment past a dangerous monster, Steel and Strength before bosses and on the last thirty floors, Sight and Safety where traps kill, Raising kept armed.\n- Magicite saved for the floors that end runs, and an Elder Magicite for the last boss.\n- Empyrean Potions bought from the Confederate custodian when they run low, and drunk freely from floor 71.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all nine bosses), plus Mapping the Realm to walk around Onokoro.\n- The same core as AutoPalace and AutoOrthos: walking, traps, fights, learning and maps improve for all of them.\n\nGETTING STARTED\n\nInstall BossMod (VBM), Mapping the Realm and, for trap locations, Palantir. Type /autoheaven (or /aheav), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoHeaven plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoHeaven",
@@ -258,24 +258,24 @@
     "Punchline": "Press Start. Climb Heaven-on-High alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoHeaven/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.35.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.35.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.35.0/latest.zip",
-    "DownloadCount": 405,
-    "LastUpdate": 1798400995,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.36.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.36.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.36.0/latest.zip",
+    "DownloadCount": 423,
+    "LastUpdate": 1798404439,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## A room of mimics\n\n- **Changed**: The pomander of Alteration was never used, so with three held the next one stayed in its coffer. On title runs one of three is now used when the next floor is among floors up to 58: it turns one room there into mimics or mandragoras. Never before a boss, never with a Flight, and not when the set runs late.\n- **Improved**: On a floor changed that way a Fortune goes first, so the mimics can leave coffers.\n- **Improved**: Tanks pull nothing more in while they fight a mimic (the Quivering Coffers).\n- **Improved**: The mandragoras an Alteration makes never attack first, so it no longer goes round them or counts them as guards."
+    "Changelog": "## Cinematic camera\n\n- **New**: Cinematic camera: pick a key in Settings, BossMod and feedback, and press it to film the bot. The camera cuts between seven kinds of shot. The interface goes away: what's left is the fight's numbers, your HP and the target's, and a panel with what the bot is doing. The key again brings everything back. It changes only the picture, not how the bot plays.\n- **Fixed**: With Mapping the Realm doing the walking, it could run into the wall beside a door and stay there. The map of the walls we draw for VBM showed the sides of a doorway as open ground: now only its middle is, and VBM goes through there. Reported by a player.\n- **Fixed**: Maps already drawn that way are drawn again on their own, once, the first time you're on those floors. VBM uses the new one from the next time you enter."
   },
   {
     "Author": "GitHixy",
     "Name": "AutoPilgrim",
     "InternalName": "AutoPilgrim",
-    "AssemblyVersion": "0.1.37.0",
+    "AssemblyVersion": "0.1.38.0",
     "Description": "AutoPilgrim runs Pilgrim's Traverse for you, solo, from the moment you press Start: it travels to Il Mheg, talks to Vanthau, picks and resets save slots, enters, fights, uses pomanders and incense, steps on the Pylon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Vanthau's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100 for The Enlightened, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day.\n- Pomanders used on purpose: Witching when a pull goes wrong, Steel, Strength and Haste before bosses, Purification when a trap takes your skills away, Devotion where its votive can still come, Sight and Safety where traps kill.\n- Incense with a plan: Barkbalm for the bosses and always one for floor 99, Poisonfruit and Mazeroot for lost fights and the last floors.\n- Votive candelabras lit on the way, and the transformations they give put to use.\n- Pilgrim's Potions bought from Ose Wyd when they run low, and drunk freely from floor 71.\n- A trap map of its own, made by the players: every trap a Pomander of Sight shows, or someone steps on, is there for everybody.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all ten bosses), plus Mapping the Realm to walk in Il Mheg.\n- The same core as AutoPalace, AutoOrthos and AutoHeaven: walking, traps, fights, learning and maps improve for all of them.\n\nGETTING STARTED\n\nInstall BossMod (VBM), Mapping the Realm and, for trap locations, Palantir. Type /autopilgrim (or /apil), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPilgrim plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPilgrim",
@@ -297,17 +297,17 @@
     "Punchline": "Press Start. Walk Pilgrim's Traverse alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPilgrim/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.37.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.37.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.37.0/latest.zip",
-    "DownloadCount": 302,
-    "LastUpdate": 1798400986,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.38.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.38.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.38.0/latest.zip",
+    "DownloadCount": 317,
+    "LastUpdate": 1798404442,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## A room of mimics\n\n- **Changed**: The pomander of Alteration was never used, so with three held the next one stayed in its coffer. On title runs one of three is now used when the next floor is among floors up to 58: it turns one room there into mimics or mandragoras. Never before a boss, never with a Flight or a Devotion, and not when the set runs late.\n- **Improved**: On a floor changed that way a Fortune goes first, so the mimics can leave coffers.\n- **Improved**: Tanks pull nothing more in while they fight a mimic.\n- **Improved**: The mandragoras an Alteration makes never attack first, so it no longer goes round them or counts them as guards."
+    "Changelog": "## Cinematic camera\n\n- **New**: Cinematic camera: pick a key in Settings, BossMod and feedback, and press it to film the bot. The camera cuts between seven kinds of shot. The interface goes away: what's left is the fight's numbers, your HP and the target's, and a panel with what the bot is doing. The key again brings everything back. It changes only the picture, not how the bot plays.\n- **Fixed**: With Mapping the Realm doing the walking, it could run into the wall beside a door and stay there. The map of the walls we draw for VBM showed the sides of a doorway as open ground: now only its middle is, and VBM goes through there. Reported by a player.\n- **Fixed**: Maps already drawn that way are drawn again on their own, once, the first time you're on those floors. VBM uses the new one from the next time you enter.\n- **Fixed**: The rooms of floors 41 to 80 were taken for too large to be one floor, so VBM never got a map of their walls from Mapping the Realm."
   }
 ]
