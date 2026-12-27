@@ -44,7 +44,11 @@ def unix_time(iso):
 
 def build_entry(plugin):
     repo = plugin["repo"]
-    releases = json.loads(fetch(f"https://api.github.com/repos/{repo}/releases?per_page=50"))
+    # Every page: the download count is over all of a plugin's versions, and would go down as old ones fell out.
+    releases, page = [], 1
+    while batch := json.loads(fetch(f"https://api.github.com/repos/{repo}/releases?per_page=100&page={page}")):
+        releases += batch
+        page += 1
     releases = [r for r in releases if not r["draft"] and find_asset(r)]
     stable = next((r for r in releases if not r["prerelease"]), None)
     testing = next((r for r in releases if r["prerelease"]), None)
