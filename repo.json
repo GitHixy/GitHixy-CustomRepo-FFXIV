@@ -222,7 +222,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.97.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.97.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.97.0/latest.zip",
-    "DownloadCount": 1003,
+    "DownloadCount": 1004,
     "LastUpdate": 1798469557,
     "CategoryTags": [
       "duty",
@@ -275,7 +275,7 @@
     "Author": "GitHixy",
     "Name": "AutoPilgrim",
     "InternalName": "AutoPilgrim",
-    "AssemblyVersion": "0.1.53.0",
+    "AssemblyVersion": "0.1.54.0",
     "Description": "AutoPilgrim runs Pilgrim's Traverse for you, solo, from the moment you press Start: it travels to Il Mheg, talks to Vanthau, picks and resets save slots, enters, fights, uses pomanders and incense, steps on the Pylon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Vanthau's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100 for The Enlightened, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day.\n- Pomanders used on purpose: Witching when a pull goes wrong, Steel, Strength and Haste before bosses, Purification when a trap takes your skills away, Devotion where its votive can still come, Sight and Safety where traps kill.\n- Incense with a plan: Barkbalm for the bosses and always one for floor 99, Poisonfruit and Mazeroot for lost fights and the last floors.\n- Votive candelabras lit on the way, and the transformations they give put to use.\n- Pilgrim's Potions bought from Ose Wyd when they run low, and drunk freely from floor 71.\n- A trap map of its own, made by the players: every trap a Pomander of Sight shows, or someone steps on, is there for everybody.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all ten bosses), plus Mapping the Realm to walk in Il Mheg.\n- The same core as AutoPalace, AutoOrthos and AutoHeaven: walking, traps, fights, learning and maps improve for all of them.\n\nGETTING STARTED\n\nInstall BossMod (VBM), Mapping the Realm and, for trap locations, Palantir. Type /autopilgrim (or /apil), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPilgrim plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPilgrim",
@@ -297,17 +297,17 @@
     "Punchline": "Press Start. Walk Pilgrim's Traverse alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPilgrim/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.53.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.53.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.53.0/latest.zip",
-    "DownloadCount": 509,
-    "LastUpdate": 1798469543,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.54.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.54.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.54.0/latest.zip",
+    "DownloadCount": 510,
+    "LastUpdate": 1798469788,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Tanks let monsters sleep\n\n- **Fixed**: Tanks: Reprisal no longer goes off with a monster asleep in its reach, which it woke up. Area attacks wait too while two or more sleep in reach. Reported by a player."
+    "Changelog": "## Traverse Talos's ring\n\n- **Fixed**: Traverse Talos (61-69): moving a fight away from a patrol or from sleeping monsters could walk you into Subduction, the ring that follows Accelerate with no cast bar and kills from full HP. The character now stays put for the dodge until the ring is over."
   }
 ]
