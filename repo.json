@@ -156,6 +156,43 @@
   },
   {
     "Author": "GitHixy",
+    "Name": "UndeFATEable",
+    "InternalName": "UndeFATEable",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Farms FATEs in the zones you pick, choosing each one by the bicolor gemstones it pays for the time it takes. Works in every expansion.\n\nFarm for gemstones, Shared FATE ranks, relic items or job levels. It can spend the gemstones on your list while it farms, change instance when a zone runs dry, repair, eat, extract materia, call your chocobo and see to your retainers, buying the dark matter and Gysahl Greens it uses. Alone, or following a party leader.\n\nNeeds BossMod (VBM) and Mapping the Realm. Works with RotationSolver Reborn, Knightshopper, Lifestream, AutoRetainer, TextAdvance and FateLimit.\n\nType /undefateable (or /uf) to open it.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/GitHixy/UndeFATEable",
+    "Tags": [
+      "fate",
+      "bicolor gemstones",
+      "farming",
+      "automation",
+      "bossmod",
+      "mapping the realm"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "FATE farming that always takes the FATE worth the most.",
+    "AcceptsFeedback": true,
+    "IconUrl": "https://raw.githubusercontent.com/GitHixy/UndeFATEable/main/icon.png",
+    "DownloadLinkInstall": "https://github.com/GitHixy/UndeFATEable/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/UndeFATEable/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/UndeFATEable/releases/download/v0.1.0.0/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1798557608,
+    "CategoryTags": [
+      "utility",
+      "automation"
+    ],
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "Changelog": "**The first release**\n\n- **New**: Farms FATEs in the zones you pick, in every expansion, choosing each one by the bicolor gemstones it pays for the time it takes.\n- **New**: Four goals: gemstones, Shared FATE ranks, relic items or any other item FATEs give, and job levels.\n- **New**: Spends the gemstones during the run on a list you put in order, through Knightshopper.\n- **New**: Sees to the rest between FATEs: repairs, materia, food, your chocobo and your retainers, buying the dark matter and Gysahl Greens it uses.\n- **New**: Changes instance or zone when there's nothing left to do.\n- **New**: Attacks with BossMod (VBM), or with RotationSolver Reborn if you prefer.\n- **New**: Party mode: one leads and the others follow, each landing in its own spot.\n- **New**: Cinematic view, F10 during a run.\n- Tried in game so far on Dawntrail's slay and defend FATEs, alone, with VBM attacking. Collect and escort FATEs, party mode and RotationSolver haven't had a real test yet: tell us how they go."
+  },
+  {
+    "Author": "GitHixy",
     "Name": "AutoPalace",
     "InternalName": "AutoPalace",
     "AssemblyVersion": "0.3.196.0",
