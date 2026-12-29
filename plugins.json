@@ -3,6 +3,7 @@
   { "repo": "GitHixy/MoogleMap",   "categoryTags": ["ui", "utility"] },
   { "repo": "GitHixy/Aethermeter", "categoryTags": ["ui", "jobs"] },
   { "repo": "GitHixy/ProAutoInviter", "categoryTags": ["social", "utility"] },
+  { "repo": "GitHixy/UndeFATEable",   "categoryTags": ["utility", "automation"] },
   { "repo": "GitHixy/AutoPalace",     "categoryTags": ["duty", "automation"] },
   { "repo": "GitHixy/AutoOrthos",     "categoryTags": ["duty", "automation"] },
   { "repo": "GitHixy/AutoHeaven",     "categoryTags": ["duty", "automation"] },

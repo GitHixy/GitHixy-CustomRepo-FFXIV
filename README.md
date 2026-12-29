@@ -3,6 +3,7 @@
   <img src="https://raw.githubusercontent.com/GitHixy/MoogleMap/main/icon.png" alt="MoogleMap" width="64" height="64">
   <img src="https://raw.githubusercontent.com/GitHixy/Aethermeter/main/icon.png" alt="Aethermeter" width="64" height="64">
   <img src="https://raw.githubusercontent.com/GitHixy/ProAutoInviter/main/icon.png" alt="ProAutoInviter" width="64" height="64">
+  <img src="https://raw.githubusercontent.com/GitHixy/UndeFATEable/main/icon.png" alt="UndeFATEable" width="64" height="64">
   <img src="https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png" alt="AutoPalace" width="64" height="64">
   <img src="https://raw.githubusercontent.com/GitHixy/AutoHeaven/main/icon.png" alt="AutoHeaven" width="64" height="64">
   <img src="https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png" alt="AutoOrthos" width="64" height="64">
@@ -42,13 +43,14 @@ Add it once and you can install, and get automatic updates for, every plugin lis
 | <img src="https://raw.githubusercontent.com/GitHixy/MoogleMap/main/icon.png" width="40"> | [**MoogleMap**](https://github.com/GitHixy/MoogleMap) | A see-through map over your screen, one key away. Kupo! |
 | <img src="https://raw.githubusercontent.com/GitHixy/Aethermeter/main/icon.png" width="40"> | [**Aethermeter**](https://github.com/GitHixy/Aethermeter) | A damage and healing meter that lives inside the game. |
 | <img src="https://raw.githubusercontent.com/GitHixy/ProAutoInviter/main/icon.png" width="40"> | [**ProAutoInviter**](https://github.com/GitHixy/ProAutoInviter) | Invite the people who ask for a party, and only them. |
+| <img src="https://raw.githubusercontent.com/GitHixy/UndeFATEable/main/icon.png" width="40"> | [**UndeFATEable**](https://github.com/GitHixy/UndeFATEable) | A bot that farms FATEs, always the one worth the most, and spends the gemstones. ⚠️ Not recommended, see below. |
 | <img src="https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png" width="40"> | [**AutoPalace**](https://github.com/GitHixy/AutoPalace) | A bot that climbs the Palace of the Dead solo, floor 1 to 200. ⚠️ Not recommended, see below. |
 | <img src="https://raw.githubusercontent.com/GitHixy/AutoHeaven/main/icon.png" width="40"> | [**AutoHeaven**](https://github.com/GitHixy/AutoHeaven) | The same bot for Heaven-on-High, solo, floor 1 to 100. ⚠️ Not recommended, see below. |
 | <img src="https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png" width="40"> | [**AutoOrthos**](https://github.com/GitHixy/AutoOrthos) | The same bot for Eureka Orthos, solo, floor 1 to 100. ⚠️ Not recommended, see below. |
 | <img src="https://raw.githubusercontent.com/GitHixy/AutoPilgrim/main/icon.png" width="40"> | [**AutoPilgrim**](https://github.com/GitHixy/AutoPilgrim) | The same bot for Pilgrim's Traverse, solo, floor 1 to 100. ⚠️ Not recommended, see below. |
 
 > [!IMPORTANT]
-> **ProAutoInviter acts for you.** Unlike the other plugins here, which are purely visual, it sends party invites on your behalf when someone's chat message matches your keywords. That's why it lives only in this repository and will never be on the official one. It never writes in chat and it's off in PvP. Use it with common sense.
+> **ProAutoInviter acts for you.** Unlike the visual plugins here, it sends party invites on your behalf when someone's chat message matches your keywords. That's why it lives only in this repository and will never be on the official one. It never writes in chat and it's off in PvP. Use it with common sense.
 
 > [!CAUTION]
 > **AutoPalace is a bot, and I don't recommend using it.** It plays the Palace of the Dead for you, from Quarrymill to floor 200, which breaks Final Fantasy XIV's terms of service and can get an account banned. It's published as an experiment and will never be on the official repository. If you install it, it's at your own risk; don't discuss it in game. You can follow what it learns on [its page](https://githixypluginffxiv.vercel.app/plugins/autopalace).
@@ -58,6 +60,8 @@ Add it once and you can install, and get automatic updates for, every plugin lis
 > **AutoHeaven is the same bot for Heaven-on-High,** and the same warning applies. [Its page](https://githixypluginffxiv.vercel.app/plugins/autoheaven).
 >
 > **AutoPilgrim is the same bot for Pilgrim's Traverse,** and the same warning applies. [Its page](https://githixypluginffxiv.vercel.app/plugins/autopilgrim).
+>
+> **UndeFATEable is a bot too:** it farms FATEs for you, in any expansion, and the same warning applies. [Its page](https://githixypluginffxiv.vercel.app/plugins/undefateable).
 
 > [!WARNING]
 > **Aethermeter: logs for FFLogs don't work yet.** FFLogs doesn't accept logs written by Aethermeter as valid, so they can't be used for rankings. I've contacted FF Logs about making them compliant, and I'll update this page when there's news. For ranked logs, keep using ACT or [IINACT](https://github.com/marzent/IINACT) for now.
