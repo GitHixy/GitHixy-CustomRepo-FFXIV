@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 585,
+    "DownloadCount": 586,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -66,7 +66,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
-    "DownloadCount": 621,
+    "DownloadCount": 622,
     "LastUpdate": 1798157848,
     "CategoryTags": [
       "ui",
@@ -105,7 +105,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 669,
+    "DownloadCount": 670,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -144,7 +144,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
-    "DownloadCount": 399,
+    "DownloadCount": 400,
     "LastUpdate": 1798060135,
     "CategoryTags": [
       "social",
@@ -158,7 +158,7 @@
     "Author": "GitHixy",
     "Name": "UndeFATEable",
     "InternalName": "UndeFATEable",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.1.1.0",
     "Description": "Farms FATEs in the zones you pick, choosing each one by the bicolor gemstones it pays for the time it takes. Works in every expansion.\n\nFarm for gemstones, Shared FATE ranks, relic items or job levels. It can spend the gemstones on your list while it farms, change instance when a zone runs dry, repair, eat, extract materia, call your chocobo and see to your retainers, buying the dark matter and Gysahl Greens it uses. Alone, or following a party leader.\n\nNeeds BossMod (VBM) and Mapping the Realm. Works with RotationSolver Reborn, Knightshopper, Lifestream, AutoRetainer, TextAdvance and FateLimit.\n\nType /undefateable (or /uf) to open it.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/UndeFATEable",
@@ -178,18 +178,18 @@
     "Punchline": "FATE farming that always takes the FATE worth the most.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/UndeFATEable/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/UndeFATEable/releases/download/v0.1.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/UndeFATEable/releases/download/v0.1.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/UndeFATEable/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 5,
-    "LastUpdate": 1798557608,
+    "DownloadLinkInstall": "https://github.com/GitHixy/UndeFATEable/releases/download/v0.1.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/UndeFATEable/releases/download/v0.1.1.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/UndeFATEable/releases/download/v0.1.1.0/latest.zip",
+    "DownloadCount": 8,
+    "LastUpdate": 1798571787,
     "CategoryTags": [
       "utility",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "**The first release**\n\n- **New**: Farms FATEs in the zones you pick, in every expansion, choosing each one by the bicolor gemstones it pays for the time it takes.\n- **New**: Four goals: gemstones, Shared FATE ranks, relic items or any other item FATEs give, and job levels.\n- **New**: Spends the gemstones during the run on a list you put in order, through Knightshopper.\n- **New**: Sees to the rest between FATEs: repairs, materia, food, your chocobo and your retainers, buying the dark matter and Gysahl Greens it uses.\n- **New**: Changes instance or zone when there's nothing left to do.\n- **New**: Attacks with BossMod (VBM), or with RotationSolver Reborn if you prefer.\n- **New**: Party mode: one leads and the others follow, each landing in its own spot.\n- **New**: Cinematic view, F10 during a run.\n- Tried in game so far on Dawntrail's slay and defend FATEs, alone, with VBM attacking. Collect and escort FATEs, party mode and RotationSolver haven't had a real test yet: tell us how they go."
+    "Changelog": "**See what you're still missing**\n\n- **New**: A green check marks the minions, orchestrion rolls, Triple Triad cards, mounts and other unlocks your character has already learned, in the item menus and on your shopping list. Thanks to Kunaiswarm for the idea.\n- **Changed**: What you've already learned is never bought, even when it's on the list. Before, an item you had bought and learned was bought again.\n- **Fixed**: The menu of items to buy stopped at 60, so some showed only in a search. Now it lists everything the expansion sells."
   },
   {
     "Author": "GitHixy",
@@ -220,7 +220,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.196.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.196.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.196.0/latest.zip",
-    "DownloadCount": 3303,
+    "DownloadCount": 3312,
     "LastUpdate": 1798555154,
     "CategoryTags": [
       "duty",
@@ -259,7 +259,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.108.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.108.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.108.0/latest.zip",
-    "DownloadCount": 1282,
+    "DownloadCount": 1287,
     "LastUpdate": 1798555177,
     "CategoryTags": [
       "duty",
@@ -298,7 +298,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.62.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.62.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.62.0/latest.zip",
-    "DownloadCount": 881,
+    "DownloadCount": 888,
     "LastUpdate": 1798555161,
     "CategoryTags": [
       "duty",
@@ -337,7 +337,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.67.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.67.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.67.0/latest.zip",
-    "DownloadCount": 801,
+    "DownloadCount": 806,
     "LastUpdate": 1798557458,
     "CategoryTags": [
       "duty",
