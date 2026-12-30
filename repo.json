@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 598,
+    "DownloadCount": 599,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -66,7 +66,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
-    "DownloadCount": 636,
+    "DownloadCount": 637,
     "LastUpdate": 1798157848,
     "CategoryTags": [
       "ui",
@@ -105,7 +105,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 687,
+    "DownloadCount": 688,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -144,7 +144,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
-    "DownloadCount": 412,
+    "DownloadCount": 413,
     "LastUpdate": 1798060135,
     "CategoryTags": [
       "social",
@@ -181,7 +181,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/UndeFATEable/releases/download/v0.1.1.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/UndeFATEable/releases/download/v0.1.1.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/UndeFATEable/releases/download/v0.1.1.0/latest.zip",
-    "DownloadCount": 25,
+    "DownloadCount": 27,
     "LastUpdate": 1798571787,
     "CategoryTags": [
       "utility",
@@ -195,7 +195,7 @@
     "Author": "GitHixy",
     "Name": "AutoPalace",
     "InternalName": "AutoPalace",
-    "AssemblyVersion": "0.3.202.0",
+    "AssemblyVersion": "0.3.203.0",
     "Description": "AutoPalace runs the Palace of the Dead for you, solo, from the moment you press Start: it travels to Quarrymill, talks to the captain, picks and resets save slots, enters, fights, uses pomanders, steps on the Cairn of Passage and comes back for the next set, until floor 200.\n\nWHAT YOU GET\n\n- One button. Teleport, the captain's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo title run from floor 1 to 200, set after set, the save kept between sessions. No practice or farming sets: the aetherpool grows on the way.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day. It keeps to what has proven safe, and tries a faster style only after a clean floor at full health.\n- Pomanders used on purpose: Steel and Strength for bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Purity for pox, Witching and Lust when a pull goes wrong, Raising before the scary floors.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module, plus Mapping the Realm to walk around Quarrymill.\n- A live view of the run, what it's thinking, and everything it has learned.\n\nGETTING STARTED\n\nInstall BossMod (VBM), Mapping the Realm and, for trap locations, Palantir. Type /autopalace (or /apal), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPalace plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPalace",
@@ -217,24 +217,24 @@
     "Punchline": "Press Start. Climb the Palace of the Dead alone, floor 1 to 200.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.202.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.202.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.202.0/latest.zip",
-    "DownloadCount": 3591,
-    "LastUpdate": 1798631358,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.203.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.203.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.203.0/latest.zip",
+    "DownloadCount": 3649,
+    "LastUpdate": 1798648077,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Why it does that\n\n- **New**: The overlay lists the last five decisions and why: a coffer opened or left, a rest, a dodge, a defensive, a pomander used or kept. What still holds is lit, the rest goes faint. It can be turned off in Settings.\n- **New**: The overlay's height can be dragged, and NOW, DANGER and EchoAI fold away with a click on their title. The list of decisions stays in sight.\n- **Improved**: After a revival nothing new is woken until the Weakness is over, unless you're late. About 4 in 10 fights begun right after getting up ended in another knock-out.\n- **Fixed**: Tanks: the interrupt goes before the defensives on a room-wide blast such as Quake. Their animations could take up the whole cast.\n- **Fixed**: A monster asleep in the only corridor to the exit could stop the walk for two minutes. The straight way is now taken when there is no way round.\n- **Fixed**: Standing still in a doorway with the exit open, the character walked on into the wrong room. It now heads for the exit.\n- **Fixed**: Ranged jobs kept trying to shoot a monster the game says is out of sight. They now walk round until it shows."
+    "Changelog": "## Last stop before 1.0\n\n- **Fixed**: Shuffling half a yalm to and fro inside an attack no longer counts as leaving it: the bot steps in and walks out.\n- **Fixed**: The walk away from an attack, or from a monster that blows up as it dies, starts at once instead of waiting seconds for a route.\n- **Fixed**: After an Alteration, the bot stopped 10 yalms from the small monsters that die in one hit and turned back. It now walks right up to them.\n- **Improved**: A Serenity found with the exit already open is kept for the next floor, unless three are held."
   },
   {
     "Author": "GitHixy",
     "Name": "AutoOrthos",
     "InternalName": "AutoOrthos",
-    "AssemblyVersion": "0.1.115.0",
+    "AssemblyVersion": "0.1.116.0",
     "Description": "AutoOrthos runs Eureka Orthos for you, solo, from the moment you press Start: it travels to Mor Dhona, talks to Khatun, picks and resets save slots, enters, fights, uses protomanders, steps on the Pylon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Khatun's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which protomanders save the day.\n- Protomanders used on purpose: Witching and Storms when a pull goes wrong, Storms on Dread Beasts, Steel, Strength and Lethargy before bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Raising kept armed.\n- Orthos Potions bought at the synthesis node when they run low.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all ten Orthos bosses), plus Mapping the Realm to walk around Mor Dhona.\n- The same core as AutoPalace: walking, traps, fights, learning and maps improve for both.\n\nGETTING STARTED\n\nInstall BossMod (VBM), Mapping the Realm and, for trap locations, Palantir. Type /autoorthos (or /aorth), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoOrthos plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoOrthos",
@@ -256,24 +256,24 @@
     "Punchline": "Press Start. Climb Eureka Orthos alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.115.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.115.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.115.0/latest.zip",
-    "DownloadCount": 1445,
-    "LastUpdate": 1798631372,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.116.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.116.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.116.0/latest.zip",
+    "DownloadCount": 1469,
+    "LastUpdate": 1798648065,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Why it does that\n\n- **New**: The overlay lists the last five decisions and why: a coffer opened or left, a rest, a dodge, a defensive, a pomander used or kept. What still holds is lit, the rest goes faint. It can be turned off in Settings.\n- **New**: The overlay's height can be dragged, and NOW, DANGER and EchoAI fold away with a click on their title. The list of decisions stays in sight.\n- **Improved**: After a revival nothing new is woken until the Weakness is over, unless you're late. About 4 in 10 fights begun right after getting up ended in another knock-out.\n- **Fixed**: Tanks: the interrupt goes before the defensives on a room-wide blast such as Quake. Their animations could take up the whole cast.\n- **Fixed**: A monster asleep in the only corridor to the exit could stop the walk for two minutes. The straight way is now taken when there is no way round.\n- **Fixed**: Standing still in a doorway with the exit open, the character walked on into the wrong room. It now heads for the exit.\n- **Fixed**: Ranged jobs kept trying to shoot a monster the game says is out of sight. They now walk round until it shows."
+    "Changelog": "## Last stop before 1.0\n\n- **Improved**: From floor 31: when VBM stays in an attack, the bot now walks out after 0.45 seconds instead of at the last moment.\n- **Fixed**: Shuffling half a yalm to and fro inside an attack no longer counts as leaving it: the bot steps in and walks out.\n- **Fixed**: The walk away from an attack, or from a monster that blows up as it dies, starts at once instead of waiting seconds for a route.\n- **Fixed**: After an Alteration, the bot stopped 10 yalms from the small monsters that die in one hit and turned back. It now walks right up to them.\n- **Improved**: A Serenity found with the exit already open is kept for the next floor, unless three are held."
   },
   {
     "Author": "GitHixy",
     "Name": "AutoHeaven",
     "InternalName": "AutoHeaven",
-    "AssemblyVersion": "0.1.68.0",
+    "AssemblyVersion": "0.1.69.0",
     "Description": "AutoHeaven runs Heaven-on-High for you, solo, from the moment you press Start: it travels to Onokoro, talks to Kyusei, picks and resets save slots, enters, fights, uses pomanders and magicite, steps on the Beacon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Kyusei's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100 for Lone Hero, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day.\n- Pomanders used on purpose: Witching, Petrification and Frailty when a pull goes wrong, Concealment past a dangerous monster, Steel and Strength before bosses and on the last thirty floors, Sight and Safety where traps kill, Raising kept armed.\n- Magicite saved for the floors that end runs, and an Elder Magicite for the last boss.\n- Empyrean Potions bought from the Confederate custodian when they run low, and drunk freely from floor 71.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all nine bosses), plus Mapping the Realm to walk around Onokoro.\n- The same core as AutoPalace and AutoOrthos: walking, traps, fights, learning and maps improve for all of them.\n\nGETTING STARTED\n\nInstall BossMod (VBM), Mapping the Realm and, for trap locations, Palantir. Type /autoheaven (or /aheav), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoHeaven plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoHeaven",
@@ -295,24 +295,24 @@
     "Punchline": "Press Start. Climb Heaven-on-High alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoHeaven/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.68.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.68.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.68.0/latest.zip",
-    "DownloadCount": 1035,
-    "LastUpdate": 1798631384,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.69.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.69.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.69.0/latest.zip",
+    "DownloadCount": 1057,
+    "LastUpdate": 1798648075,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Why it does that\n\n- **New**: The overlay lists the last five decisions and why: a coffer opened or left, a rest, a dodge, a defensive, a pomander used or kept. What still holds is lit, the rest goes faint. It can be turned off in Settings.\n- **New**: The overlay's height can be dragged, and NOW, DANGER and EchoAI fold away with a click on their title. The list of decisions stays in sight.\n- **Improved**: After a revival nothing new is woken until the Weakness is over, unless you're late. About 4 in 10 fights begun right after getting up ended in another knock-out.\n- **Fixed**: Tanks: the interrupt goes before the defensives on a room-wide blast such as Quake. Their animations could take up the whole cast.\n- **Fixed**: A monster asleep in the only corridor to the exit could stop the walk for two minutes. The straight way is now taken when there is no way round.\n- **Fixed**: Standing still in a doorway with the exit open, the character walked on into the wrong room. It now heads for the exit.\n- **Fixed**: Ranged jobs kept trying to shoot a monster the game says is out of sight. They now walk round until it shows."
+    "Changelog": "## Last stop before 1.0\n\n- **Improved**: From floor 51: when VBM stays in an attack, the bot now walks out after 0.45 seconds instead of at the last moment.\n- **Fixed**: Shuffling half a yalm to and fro inside an attack no longer counts as leaving it: the bot steps in and walks out.\n- **Fixed**: The walk away from an attack, or from a monster that blows up as it dies, starts at once instead of waiting seconds for a route.\n- **Fixed**: After an Alteration, the bot stopped 10 yalms from the small monsters that die in one hit and turned back. It now walks right up to them.\n- **Improved**: A Serenity found with the exit already open is kept for the next floor, unless three are held."
   },
   {
     "Author": "GitHixy",
     "Name": "AutoPilgrim",
     "InternalName": "AutoPilgrim",
-    "AssemblyVersion": "0.1.76.0",
+    "AssemblyVersion": "0.1.77.0",
     "Description": "AutoPilgrim runs Pilgrim's Traverse for you, solo, from the moment you press Start: it travels to Il Mheg, talks to Vanthau, picks and resets save slots, enters, fights, uses pomanders and incense, steps on the Pylon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Vanthau's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100 for The Enlightened, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day.\n- Pomanders used on purpose: Witching when a pull goes wrong, Steel, Strength and Haste before bosses, Purification when a trap takes your skills away, Devotion where its votive can still come, Sight and Safety where traps kill.\n- Incense with a plan: Barkbalm for the bosses and always one for floor 99, Poisonfruit and Mazeroot for lost fights and the last floors.\n- Votive candelabras lit on the way, and the transformations they give put to use.\n- Pilgrim's Potions bought from Ose Wyd when they run low, and drunk freely from floor 71.\n- A trap map of its own, made by the players: every trap a Pomander of Sight shows, or someone steps on, is there for everybody.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all ten bosses), plus Mapping the Realm to walk in Il Mheg.\n- The same core as AutoPalace, AutoOrthos and AutoHeaven: walking, traps, fights, learning and maps improve for all of them.\n\nGETTING STARTED\n\nInstall BossMod (VBM), Mapping the Realm and, for trap locations, Palantir. Type /autopilgrim (or /apil), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPilgrim plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPilgrim",
@@ -334,17 +334,17 @@
     "Punchline": "Press Start. Walk Pilgrim's Traverse alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPilgrim/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.76.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.76.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.76.0/latest.zip",
-    "DownloadCount": 988,
-    "LastUpdate": 1798631389,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.77.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.77.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.77.0/latest.zip",
+    "DownloadCount": 1014,
+    "LastUpdate": 1798648067,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Why it does that\n\n- **New**: The overlay lists the last five decisions and why: a coffer opened or left, a rest, a dodge, a defensive, a pomander used or kept. What still holds is lit, the rest goes faint. It can be turned off in Settings.\n- **New**: The overlay says so when the last Barkbalm is kept for floor 99.\n- **New**: The overlay's height can be dragged, and NOW, DANGER and EchoAI fold away with a click on their title. The list of decisions stays in sight.\n- **Improved**: After a revival nothing new is woken until the Weakness is over, unless you're late. About 4 in 10 fights begun right after getting up ended in another knock-out.\n- **Fixed**: Tanks: the interrupt goes before the defensives on a room-wide blast such as Quake. Their animations could take up the whole cast.\n- **Fixed**: A monster asleep in the only corridor to the exit could stop the walk for two minutes. The straight way is now taken when there is no way round.\n- **Fixed**: Standing still in a doorway with the exit open, the character walked on into the wrong room. It now heads for the exit.\n- **Fixed**: Ranged jobs kept trying to shoot a monster the game says is out of sight. They now walk round until it shows."
+    "Changelog": "## Last stop before 1.0\n\n- **Improved**: From floor 51: when VBM stays in an attack, the bot now walks out after 0.45 seconds instead of at the last moment.\n- **Fixed**: Shuffling half a yalm to and fro inside an attack no longer counts as leaving it: the bot steps in and walks out.\n- **Fixed**: The walk away from an attack, or from a monster that blows up as it dies, starts at once instead of waiting seconds for a route.\n- **New**: Tanks: the invulnerability goes up when there is no time left to get away from a Huldu (71-74) or a Dreamer (91-98) about to blow up.\n- **Fixed**: After an Alteration, the bot stopped 10 yalms from the small monsters that die in one hit and turned back. It now walks right up to them.\n- **Improved**: A Serenity found with the exit already open is kept for the next floor, unless three are held."
   }
 ]
