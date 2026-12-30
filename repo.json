@@ -28,7 +28,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Chant/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 594,
+    "DownloadCount": 595,
     "LastUpdate": 1793219412,
     "CategoryTags": [
       "ui",
@@ -66,7 +66,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/MoogleMap/releases/download/v0.1.3.0/latest.zip",
-    "DownloadCount": 631,
+    "DownloadCount": 632,
     "LastUpdate": 1798157848,
     "CategoryTags": [
       "ui",
@@ -105,7 +105,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/Aethermeter/releases/download/v0.1.2.0/latest.zip",
-    "DownloadCount": 682,
+    "DownloadCount": 683,
     "LastUpdate": 1793220253,
     "CategoryTags": [
       "ui",
@@ -144,7 +144,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/ProAutoInviter/releases/download/v0.4.0.0/latest.zip",
-    "DownloadCount": 408,
+    "DownloadCount": 409,
     "LastUpdate": 1798060135,
     "CategoryTags": [
       "social",
@@ -181,7 +181,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/UndeFATEable/releases/download/v0.1.1.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/UndeFATEable/releases/download/v0.1.1.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/UndeFATEable/releases/download/v0.1.1.0/latest.zip",
-    "DownloadCount": 21,
+    "DownloadCount": 22,
     "LastUpdate": 1798571787,
     "CategoryTags": [
       "utility",
@@ -220,7 +220,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.200.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.200.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/AutoPalace/releases/download/v0.3.200.0/latest.zip",
-    "DownloadCount": 3523,
+    "DownloadCount": 3531,
     "LastUpdate": 1798615258,
     "CategoryTags": [
       "duty",
@@ -234,7 +234,7 @@
     "Author": "GitHixy",
     "Name": "AutoOrthos",
     "InternalName": "AutoOrthos",
-    "AssemblyVersion": "0.1.112.0",
+    "AssemblyVersion": "0.1.113.0",
     "Description": "AutoOrthos runs Eureka Orthos for you, solo, from the moment you press Start: it travels to Mor Dhona, talks to Khatun, picks and resets save slots, enters, fights, uses protomanders, steps on the Pylon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Khatun's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which protomanders save the day.\n- Protomanders used on purpose: Witching and Storms when a pull goes wrong, Storms on Dread Beasts, Steel, Strength and Lethargy before bosses, Sight and Safety where traps kill, Serenity for nasty enchantments, Raising kept armed.\n- Orthos Potions bought at the synthesis node when they run low.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all ten Orthos bosses), plus Mapping the Realm to walk around Mor Dhona.\n- The same core as AutoPalace: walking, traps, fights, learning and maps improve for both.\n\nGETTING STARTED\n\nInstall BossMod (VBM), Mapping the Realm and, for trap locations, Palantir. Type /autoorthos (or /aorth), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoOrthos plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoOrthos",
@@ -256,18 +256,18 @@
     "Punchline": "Press Start. Climb Eureka Orthos alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.112.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.112.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.112.0/latest.zip",
-    "DownloadCount": 1401,
-    "LastUpdate": 1798615264,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.113.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.113.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoOrthos/releases/download/v0.1.113.0/latest.zip",
+    "DownloadCount": 1409,
+    "LastUpdate": 1798622063,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Twisters and Sickly Sneeze\n\n- **Fixed**: Twintania's Clone (floor 40): the character could step off a Twister, not see it yet, take it for gone and walk back into it, dying from full HP. Now it waits for the Twister to show up. Reported by a player.\n- **Fixed**: Sickly Sneeze (Orthos Goobbue, floors 45-47) has no marker, so its size wasn't known, and from just out of its reach the character ran through it to get behind the monster. Now it stays out of reach, or steps back. Reported by a player.\n- **Fixed**: The entrance, the appraiser, the shops and the innkeeper are talked to even when the camera faces another way. The game refused, and the character stood there trying again and again."
+    "Changelog": "## Lethargy and floor 99\n\n- **Fixed**: Attacks slowed by Lethargy: after leaving the area, the character was taken for stuck and walked back into it before it landed. It now waits outside.\n- **Fixed**: Floor 99: an exit already in sight before the fight no longer counts as the boss being dead, which would skip the preparation."
   },
   {
     "Author": "GitHixy",
@@ -298,7 +298,7 @@
     "DownloadLinkInstall": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.66.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.66.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/GitHixy/AutoHeaven/releases/download/v0.1.66.0/latest.zip",
-    "DownloadCount": 996,
+    "DownloadCount": 1004,
     "LastUpdate": 1798615259,
     "CategoryTags": [
       "duty",
@@ -312,7 +312,7 @@
     "Author": "GitHixy",
     "Name": "AutoPilgrim",
     "InternalName": "AutoPilgrim",
-    "AssemblyVersion": "0.1.73.0",
+    "AssemblyVersion": "0.1.74.0",
     "Description": "AutoPilgrim runs Pilgrim's Traverse for you, solo, from the moment you press Start: it travels to Il Mheg, talks to Vanthau, picks and resets save slots, enters, fights, uses pomanders and incense, steps on the Pylon of Passage and comes back for the next set, until floor 100.\n\nWHAT YOU GET\n\n- One button. Teleport, Vanthau's menus, save slots, the duty pop-up, every floor, every boss and the way out, with nothing for you to click.\n- One goal: the solo run from floor 1 to 100 for The Enlightened, set after set, the save kept between sessions.\n- A brain that learns from every floor it plays: how hard to pull, when to just head for the exit, which monsters hurt and which pomanders save the day.\n- Pomanders used on purpose: Witching when a pull goes wrong, Steel, Strength and Haste before bosses, Purification when a trap takes your skills away, Devotion where its votive can still come, Sight and Safety where traps kill.\n- Incense with a plan: Barkbalm for the bosses and always one for floor 99, Poisonfruit and Mazeroot for lost fights and the last floors.\n- Votive candelabras lit on the way, and the transformations they give put to use.\n- Pilgrim's Potions bought from Ose Wyd when they run low, and drunk freely from floor 71.\n- A trap map of its own, made by the players: every trap a Pomander of Sight shows, or someone steps on, is there for everybody.\n- Works for every combat job, on top of BossMod (VBM): its AI, its rotations and its Deep Dungeon module (all ten bosses), plus Mapping the Realm to walk in Il Mheg.\n- The same core as AutoPalace, AutoOrthos and AutoHeaven: walking, traps, fights, learning and maps improve for all of them.\n\nGETTING STARTED\n\nInstall BossMod (VBM), Mapping the Realm and, for trap locations, Palantir. Type /autopilgrim (or /apil), check the Run tab is all green, and press Start.\nFound a bug? Settings > Diagnostics copies a report for you, or come and talk about it on Discord: https://discord.gg/9kjUjWDBkJ\n\nGOOD TO KNOW\n\nAutoPilgrim plays the game for you, which is why it lives in a custom repository and will never be on the official one. It shares anonymous figures (floors, deaths, hits) so every player learns from the others; you can turn that off in Settings.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/GitHixy/AutoPilgrim",
@@ -334,17 +334,17 @@
     "Punchline": "Press Start. Walk Pilgrim's Traverse alone, floor 1 to 100.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/GitHixy/AutoPilgrim/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.73.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.73.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.73.0/latest.zip",
-    "DownloadCount": 934,
-    "LastUpdate": 1798620044,
+    "DownloadLinkInstall": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.74.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.74.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GitHixy/AutoPilgrim/releases/download/v0.1.74.0/latest.zip",
+    "DownloadCount": 946,
+    "LastUpdate": 1798622044,
     "CategoryTags": [
       "duty",
       "automation"
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "## Crowds on floors 81-98\n\n- **Changed**: Title runs, floors 81-98: a Poisonfruit is used as soon as three monsters are on you. It used to wait for low HP, but here most deaths come from full HP. Nobody in the recordings died after using one there.\n- **Improved**: Passions' Heat (floors 84-86) with no wall to hide behind and no stun ready, and two or more monsters on you: a Poisonfruit is used before it lands, or a tank's invulnerability. Being held still with others hitting ended several runs.\n- **Fixed**: With the map hidden, the character stopped on its way for monsters it avoids on purpose, and then went to another room, back and forth."
+    "Changelog": "## Barkbalm on floor 99\n\n- **Fixed**: Floor 99: when the exit was in sight before the fight, the boss was taken for dead and the whole preparation was skipped, Barkbalm included. The character now prepares as on any other boss.\n- **Improved**: Floor 99: if the fight starts before the Barkbalm is used, it's used during the fight.\n- **Fixed**: Attacks slowed by Lethargy: after leaving the area, the character was taken for stuck and walked back into it before it landed. It now waits outside."
   }
 ]
